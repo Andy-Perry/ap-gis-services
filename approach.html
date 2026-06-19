@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Approach — AP GIS Services</title>
+<meta name="description" content="How AP builds municipal GIS from the ground up — foundation first, then field operations, then cross-department capabilities. A managed system that works even when staff turns over.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+<div class="site-wrap">
+
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand" aria-label="AP GIS Services home">
+      <div class="nav-brand-logo">AP</div>
+      <div>
+        <span class="nav-brand-firm">Anderson Perry &amp; Associates</span>
+        <span class="nav-brand-dept">GIS Services</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="why-ap.html">Why AP</a></li>
+      <li><a href="approach.html">Our Approach</a></li>
+      <li><a href="who-benefits.html">Who Benefits</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="clients.html">Our Clients</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="get-started.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <i class="ti ti-menu-2"></i>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav" role="navigation">
+    <a href="why-ap.html">Why AP for GIS</a>
+    <a href="approach.html">Our Approach</a>
+    <a href="who-benefits.html">Who Benefits</a>
+    <a href="services.html">Our Services</a>
+    <a href="clients.html">Our Clients</a>
+    <a href="resources.html">Resources</a>
+    <a href="get-started.html">Get Started</a>
+  </div>
+</nav>
+
+<main class="page-body">
+
+<!-- HERO -->
+<div class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow">Our Approach</p>
+    <h1 class="hero-h1">Foundation first. <span>Everything else builds on top.</span></h1>
+    <p class="hero-sub">AP doesn't ask you to figure out GIS from scratch. We bring a proven sequence, pre-built templates, and an annual management structure that keeps your system current — regardless of staff turnover.</p>
+    <div class="hero-actions">
+      <a href="get-started.html" class="btn btn--primary"><i class="ti ti-calendar"></i> Schedule a call with Rusty</a>
+      <a href="services.html" class="btn btn--ghost">Explore all services</a>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 1: BLOCK DIAGRAM -->
+<div class="page-section">
+  <div class="container">
+    <div class="section-hd">
+      <p class="section-eyebrow">The service structure</p>
+      <h2 class="section-title">Three tiers, one logical sequence</h2>
+      <p class="section-sub">Every AP GIS deployment follows the same layered architecture. The foundation must come first — not because AP says so, but because the field tools and data integration layers physically depend on it. Once the foundation is in place, capabilities can be added in any order based on your priorities.</p>
+    </div>
+
+    <!-- Block diagram -->
+    <div class="block-diagram" id="block-diagram" aria-label="AP GIS service tier diagram">
+
+      <!-- Bolt-ons -->
+      <div class="bd-tier-label">Bolt-on capabilities — add in any order</div>
+      <div class="bd-row bd-row--boltons">
+        <div class="bd-block bd-block--water" onclick="selectBlock('valve-exercising')" id="blk-valve-exercising" role="button" tabindex="0" aria-label="Valve exercising">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Valve exercising</div>
+        </div>
+        <div class="bd-block bd-block--water" onclick="selectBlock('hydrant-testing')" id="blk-hydrant-testing" role="button" tabindex="0" aria-label="Hydrant flow testing">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Hydrant testing</div>
+        </div>
+        <div class="bd-block bd-block--water" onclick="selectBlock('hydrant-flushing')" id="blk-hydrant-flushing" role="button" tabindex="0" aria-label="Hydrant flushing">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Hydrant flushing</div>
+        </div>
+        <div class="bd-block bd-block--water" onclick="selectBlock('tv-inspection')" id="blk-tv-inspection" role="button" tabindex="0" aria-label="TV pipe inspection">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">TV inspections</div>
+        </div>
+        <div class="bd-block bd-block--ww" onclick="selectBlock('line-flushing')" id="blk-line-flushing" role="button" tabindex="0" aria-label="Line flushing">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Line flushing</div>
+        </div>
+        <div class="bd-block bd-block--ww" onclick="selectBlock('manhole-inspection')" id="blk-manhole-inspection" role="button" tabindex="0" aria-label="Manhole inspection">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Manhole inspections</div>
+        </div>
+        <div class="bd-block bd-block--ww" onclick="selectBlock('catch-basin')" id="blk-catch-basin" role="button" tabindex="0" aria-label="Catch basin cleaning">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Catch basin cleaning</div>
+        </div>
+        <div class="bd-block bd-block--admin" onclick="selectBlock('taxlot-notify')" id="blk-taxlot-notify" role="button" tabindex="0" aria-label="Taxlot notifications">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Taxlot notifications</div>
+        </div>
+        <div class="bd-block bd-block--admin" onclick="selectBlock('citizen-maps')" id="blk-citizen-maps" role="button" tabindex="0" aria-label="Citizen maps">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Citizen maps</div>
+        </div>
+        <div class="bd-block bd-block--admin" onclick="selectBlock('dashboards')" id="blk-dashboards" role="button" tabindex="0" aria-label="Reporting dashboards">
+          <div class="bd-studs"><span></span><span></span></div>
+          <div class="bd-block-label">Dashboards</div>
+        </div>
+      </div>
+
+      <!-- Data integration -->
+      <div class="bd-tier-divider"><span>Third-party data integration</span></div>
+      <div class="bd-row bd-row--data">
+        <div class="bd-block bd-block--data" onclick="selectBlock('taxlots')" id="blk-taxlots" role="button" tabindex="0" aria-label="Tax lots">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">County tax lots</div>
+        </div>
+        <div class="bd-block bd-block--data" onclick="selectBlock('zoning')" id="blk-zoning" role="button" tabindex="0" aria-label="Zoning data">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">Zoning &amp; land use</div>
+        </div>
+        <div class="bd-block bd-block--data" onclick="selectBlock('fema')" id="blk-fema" role="button" tabindex="0" aria-label="FEMA data">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">FEMA floodplains</div>
+        </div>
+        <div class="bd-block bd-block--data" onclick="selectBlock('citylimits')" id="blk-citylimits" role="button" tabindex="0" aria-label="City limits">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">City limits &amp; UGB</div>
+        </div>
+      </div>
+
+      <!-- Foundation -->
+      <div class="bd-tier-divider"><span>Foundation — required first</span></div>
+      <div class="bd-row bd-row--foundation">
+        <div class="bd-block bd-block--found" onclick="selectBlock('arcgis-setup')" id="blk-arcgis-setup" role="button" tabindex="0" aria-label="ArcGIS Online setup">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">ArcGIS Online setup &amp; administration</div>
+        </div>
+        <div class="bd-block bd-block--found" onclick="selectBlock('db-templates')" id="blk-db-templates" role="button" tabindex="0" aria-label="Database templates">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">Standardized database templates</div>
+        </div>
+        <div class="bd-block bd-block--found" onclick="selectBlock('asset-inventory')" id="blk-asset-inventory" role="button" tabindex="0" aria-label="Asset inventory">
+          <div class="bd-studs"><span></span><span></span><span></span></div>
+          <div class="bd-block-label">High-accuracy GPS asset inventory</div>
+        </div>
+      </div>
+
+      <!-- Base rail -->
+      <div class="bd-base">AP Annual Management Agreement — the foundation everything runs on</div>
+
+      <!-- Detail panel -->
+      <div class="block-detail" id="block-detail">
+        <div class="bd-placeholder"><i class="ti ti-hand-click"></i> Click any block above to see what it does and who it's for.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:1.5rem">
+      <a href="services.html" class="btn btn--outline"><i class="ti ti-arrow-right"></i> Explore every service in detail</a>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 2: MATURITY CONTINUUM -->
+<div class="page-section page-section--alt">
+  <div class="container">
+    <div class="section-hd">
+      <p class="section-eyebrow">Where do you start?</p>
+      <h2 class="section-title">Every city starts somewhere different</h2>
+      <p class="section-sub">Some cities come to AP with nothing — no GIS account, no digital asset records, nothing. Others have an ArcGIS account they're barely using. Some have a solid foundation and want to go deeper. AP meets you exactly where you are.</p>
+    </div>
+
+    <div class="continuum-track" role="tablist" aria-label="GIS maturity stages">
+      <div class="ct-stage ct-active" onclick="selectStage(0)" role="tab" aria-selected="true" aria-controls="continuum-detail" tabindex="0">
+        <div class="ct-num">1</div>
+        <div class="ct-label">No GIS</div>
+        <div class="ct-sub">Starting from scratch</div>
+      </div>
+      <div class="ct-connector"></div>
+      <div class="ct-stage" onclick="selectStage(1)" role="tab" aria-selected="false" tabindex="0">
+        <div class="ct-num">2</div>
+        <div class="ct-label">Basic GIS</div>
+        <div class="ct-sub">Assets located, not leveraged</div>
+      </div>
+      <div class="ct-connector"></div>
+      <div class="ct-stage" onclick="selectStage(2)" role="tab" aria-selected="false" tabindex="0">
+        <div class="ct-num">3</div>
+        <div class="ct-label">Operational</div>
+        <div class="ct-sub">Field crews using GIS daily</div>
+      </div>
+      <div class="ct-connector"></div>
+      <div class="ct-stage" onclick="selectStage(3)" role="tab" aria-selected="false" tabindex="0">
+        <div class="ct-num">4</div>
+        <div class="ct-label">Advanced</div>
+        <div class="ct-sub">Cross-department platform</div>
+      </div>
+    </div>
+
+    <div class="continuum-detail" id="continuum-detail" role="tabpanel" aria-label="Stage details">
+      <!-- Populated by JS selectStage(0) on load -->
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 3: RESPONSIBILITY SPLIT -->
+<div class="page-section">
+  <div class="container">
+    <div class="section-hd">
+      <p class="section-eyebrow">Division of responsibility</p>
+      <h2 class="section-title">AP manages the complexity. Your team uses the results.</h2>
+      <p class="section-sub">The most common concern AP hears: <em>"We don't have anyone with GIS expertise."</em> That's exactly why this model exists. AP handles everything technical. Your staff never needs to open ArcGIS Pro, write a query, or manage a database schema.</p>
+    </div>
+
+    <div class="resp-grid">
+      <div class="rg-col rg-col--ap">
+        <div class="rg-col-header">
+          <i class="ti ti-tool"></i>
+          <div>
+            <div class="rg-col-title">AP manages</div>
+            <div class="rg-col-sub">The technical infrastructure — so you don't have to</div>
+          </div>
+        </div>
+        <div class="rg-items">
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','ArcGIS Online account','ti-cloud','Your account stays current, properly licensed, and correctly configured without any IT staff involvement.')">
+            <i class="ti ti-cloud"></i><span>ArcGIS Online account &amp; licensing</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','Database schemas','ti-database','When ESRI updates their standards, AP updates your database — you never need to touch the back end.')">
+            <i class="ti ti-database"></i><span>Database schemas &amp; integrity</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','Third-party data','ti-refresh','County tax lots, zoning, FEMA — AP sources and updates these on your behalf quarterly.')">
+            <i class="ti ti-refresh"></i><span>Third-party data updates (tax lots, zoning, FEMA)</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','Field app configuration','ti-device-mobile','Mobile apps, forms, and field-to-office sync configured and maintained by AP.')">
+            <i class="ti ti-device-mobile"></i><span>Field app configuration &amp; maintenance</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','New staff onboarding','ti-users','When someone new joins your team, AP configures their access and walks them through the apps — no institutional knowledge lost.')">
+            <i class="ti ti-users"></i><span>New staff onboarding &amp; training</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','Quality assurance','ti-circle-check','AP reviews data integrity quarterly and corrects errors before they become problems in planning or capital decisions.')">
+            <i class="ti ti-circle-check"></i><span>Data quality assurance &amp; correction</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','Dashboard maintenance','ti-chart-bar','As your data grows, AP ensures dashboards stay accurate and useful for council presentations.')">
+            <i class="ti ti-chart-bar"></i><span>Dashboard &amp; map maintenance</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','Direct support access','ti-headset','Questions, issues, and requests handled by the same team who built your system — business hours, under 30 minutes typical response. No tickets, no queues.')">
+            <i class="ti ti-headset"></i><span>Direct support — 8 to 5 M–F, under 30 min response</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('ap','ESRI relationship','ti-shield-check','When something breaks at the platform level, AP works directly with ESRI to resolve it. You make one call — AP handles the rest. No finger-pointing between vendors.')">
+            <i class="ti ti-shield-check"></i><span>ESRI liaison — AP resolves platform issues with ESRI directly</span>
+          </div>
+        </div>
+        <div class="rg-benefit-panel" id="resp-benefit-ap"></div>
+      </div>
+
+      <div class="rg-col rg-col--you">
+        <div class="rg-col-header">
+          <i class="ti ti-device-mobile"></i>
+          <div>
+            <div class="rg-col-title">Your team controls</div>
+            <div class="rg-col-sub">The data entry and operational decisions — where the value is</div>
+          </div>
+        </div>
+        <div class="rg-items">
+          <div class="rg-item" onmouseenter="showRespBenefit('you','Field data entry','ti-map-pin','Your crew collects and logs data using Field Maps on their phone — no GIS knowledge required, just tap and type.')">
+            <i class="ti ti-map-pin"></i><span>Field data collection (Field Maps)</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('you','Maintenance scheduling','ti-calendar','GIS supports your scheduling decisions — it doesn\'t make them. You decide what gets done and when.')">
+            <i class="ti ti-calendar"></i><span>Maintenance scheduling &amp; prioritization</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('you','System ownership','ti-lock','You own the ArcGIS account, the data, and the maps. AP has administrator access, but your entity is the account owner.')">
+            <i class="ti ti-lock"></i><span>Account ownership &amp; data sovereignty</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('you','Public map decisions','ti-world','You decide which layers are public and which stay internal. AP publishes what you authorize.')">
+            <i class="ti ti-world"></i><span>Public map content decisions</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('you','Council reporting','ti-speakerphone','Dashboards make your operational data visible — you stay in control of what gets presented and when.')">
+            <i class="ti ti-speakerphone"></i><span>Council reporting decisions</span>
+          </div>
+          <div class="rg-item" onmouseenter="showRespBenefit('you','Bolt-on selection','ti-plus','You choose which capabilities to add and when — based on your budget, priorities, and staff bandwidth.')">
+            <i class="ti ti-plus"></i><span>Capability decisions &amp; timing</span>
+          </div>
+        </div>
+        <div class="rg-benefit-panel" id="resp-benefit-you"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 4: ANNUAL AGREEMENT -->
+<div class="page-section page-section--alt">
+  <div class="container">
+    <div class="section-hd">
+      <p class="section-eyebrow">The management structure</p>
+      <h2 class="section-title">How the annual agreement works</h2>
+      <p class="section-sub">AP GIS isn't a one-time project — it's an ongoing managed service. The annual agreement is what keeps your system current, your staff supported, and your data accumulating year over year.</p>
+    </div>
+
+    <div class="agreement-card">
+      <div class="agr-header">
+        <div class="agr-header-text">
+          <div class="agr-title">AP GIS Annual Management Agreement</div>
+          <div class="agr-sub">Everything included in the base management fee (~$5,000/year)</div>
+        </div>
+        <div class="agr-price">
+          <div class="agr-price-num">~$5K</div>
+          <div class="agr-price-label">per year</div>
+        </div>
+      </div>
+      <div class="agr-body">
+        <div class="agr-includes">
+          <div class="agr-includes-label">What's included</div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>ArcGIS Online account monitoring and administration</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>Quarterly third-party data updates (tax lots, zoning, city limits)</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>Field app maintenance — forms, field maps, sync settings</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>New staff onboarding and training as needed</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>Annual data QA/QC review and error correction</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>Dashboard and map maintenance</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>Direct access to AP GIS team — 8 to 5 M–F, under 30 min typical response</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>ESRI liaison — AP works with ESRI directly when platform issues arise</span></div>
+          <div class="agr-item"><i class="ti ti-check"></i><span>Annual check-in to review priorities and plan next year</span></div>
+        </div>
+        <div class="agr-startup">
+          <div class="agr-includes-label">One-time startup cost</div>
+          <div class="agr-startup-range">$20,000 – $40,000 <span style="font-size:12px;font-weight:400;color:var(--text-3)">per utility system</span></div>
+          <p class="agr-startup-note">A one-time capital investment covering ArcGIS Online configuration, database template deployment, and GPS asset inventory. Varies by system size and whether your crew or AP technicians perform the field collection.</p>
+          <div style="margin-top:.6rem;padding:.6rem .75rem;background:var(--amber-bg);border-radius:var(--r-sm)">
+            <div style="font-size:11px;font-weight:600;color:var(--text-1);margin-bottom:.2rem">Total ongoing cost after startup</div>
+            <div style="font-size:13px;color:var(--text-2);line-height:1.5">AP management (~$5,000) + your ESRI license (~$500–700) = <strong style="color:var(--text-1)">under $700/month combined.</strong> Baker City's crew recovered that in field efficiency alone in year one — 30 minutes of paperwork eliminated per valve session, 200 sessions per year.</div>
+          </div>
+        </div>
+      </div>
+      <div class="agr-footer">
+        <div class="agr-footer-text"><strong>Your data stays yours.</strong> If you ever end the agreement, your ArcGIS Online account, all data, and all maps remain under your control. AP exports a full data package so you can continue independently or transition to a new provider.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM CTA -->
+<div class="page-section">
+  <div class="container">
+    <div class="rusty-card">
+      <div class="rc-top">
+        <div class="rc-avatar">RM</div>
+        <div>
+          <div class="rc-name">Rusty Merritt — GIS Director</div>
+          <div class="rc-role">Anderson Perry &amp; Associates, Inc.</div>
+          <div class="rc-creds">29 years GIS experience &middot; ESRI Business Partner &middot; ~40 municipal clients</div>
+        </div>
+      </div>
+      <div class="rc-bottom">
+        <div class="rc-tagline"><strong>Want to see this applied to your specific system?</strong> Rusty will walk through the sequence with your utility systems in mind — what the startup would look like, what sequence makes sense, and what a realistic first year looks like.</div>
+        <div class="rc-actions">
+          <a href="mailto:rmerrit@andersonperry.com" class="btn btn--primary"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a>
+          <a href="get-started.html" class="btn btn--ghost"><i class="ti ti-calendar"></i> Schedule a call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Anderson Perry &amp; Associates, Inc.</div>
+      <div class="footer-brand-sub">Civil engineering for Eastern Oregon and Washington municipalities since 1975. GIS services program established 2016.</div>
+      <div class="footer-contact">
+        <a href="mailto:rmerrit@andersonperry.com"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a>
+        <a href="https://www.andersonperry.com" target="_blank" rel="noopener"><i class="ti ti-world"></i> andersonperry.com</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">GIS Services</div>
+      <ul class="footer-links">
+        <li><a href="why-ap.html">Why AP for GIS</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="who-benefits.html">Who Benefits</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="clients.html">Our Clients</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="get-started.html">Get Started</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">AP Offices</div>
+      <ul class="footer-links">
+        <li><a href="#">La Grande, OR (HQ)</a></li>
+        <li><a href="#">Pendleton, OR</a></li>
+        <li><a href="#">Baker City, OR</a></li>
+        <li><a href="#">Walla Walla, WA</a></li>
+        <li><a href="#">Kennewick, WA</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">&copy; 2025 Anderson Perry &amp; Associates, Inc. All rights reserved.</span>
+    <span class="footer-copy">ESRI Authorized Business Partner</span>
+  </div>
+</footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

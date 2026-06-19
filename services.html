@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services — AP GIS Services</title>
+<meta name="description" content="The full AP GIS service menu — foundation setup, data integration, and 10 bolt-on capabilities for water, wastewater, stormwater, and city administration.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+.services-diagram { margin-bottom: 1.5rem; }
+.svc-tier-head { font-size: 10px; font-weight: 500; letter-spacing:.08em; text-transform:uppercase; color:var(--text-3); margin-bottom:.5rem; display:flex; align-items:center; gap:6px; }
+.svc-tier-head i { font-size:13px; }
+.svc-row { display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:.35rem; }
+.svc-block {
+  flex: 1; min-width: 130px;
+  border-radius: var(--r-sm) var(--r-sm) 2px 2px;
+  padding: .65rem .6rem .7rem;
+  cursor: pointer;
+  transition: transform .12s, box-shadow .12s, opacity .12s;
+  border: .5px solid transparent;
+  user-select: none;
+}
+.svc-block:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.1); }
+.svc-block.svc-selected { transform: translateY(-3px); border-width: 2px; box-shadow: 0 6px 16px rgba(0,0,0,.12); }
+.svc-block.svc-dimmed { opacity: .35; }
+.svc-studs { display:flex; gap:3px; justify-content:center; margin-bottom:.4rem; }
+.svc-stud { height:5px; width:8px; border-radius:2px 2px 1px 1px; }
+.svc-block-label { font-size:10.5px; font-weight:500; text-align:center; line-height:1.3; }
+.svc-divider { display:flex; align-items:center; gap:8px; margin:.4rem 0 .5rem; }
+.svc-divider-line { flex:1; height:.5px; background:var(--bd-1); }
+.svc-divider-text { font-size:9px; font-weight:500; letter-spacing:.07em; text-transform:uppercase; color:var(--text-3); white-space:nowrap; }
+.svc-base { border-radius:2px 2px var(--r-md) var(--r-md); padding:.5rem 1rem; background:var(--navy); text-align:center; font-size:9px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; color:rgba(255,255,255,.5); margin-top:.35rem; }
+.svc-detail { border:.5px solid var(--bd-1); border-radius:var(--r-lg); overflow:hidden; margin-top:1.25rem; display:none; }
+.svc-detail.svc-detail-visible { display:block; }
+.svc-detail-placeholder { padding:2rem; text-align:center; color:var(--text-3); font-size:13px; }
+.svc-detail-placeholder i { font-size:24px; display:block; margin-bottom:.5rem; }
+/* Legend */
+.svc-legend { display:flex; gap:.75rem; flex-wrap:wrap; margin-bottom:1rem; }
+.leg-item { display:flex; align-items:center; gap:5px; font-size:11px; color:var(--text-2); }
+.leg-sq { width:10px; height:10px; border-radius:2px; flex-shrink:0; }
+</style>
+</head>
+<body>
+<div class="site-wrap">
+
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand" aria-label="AP GIS Services home">
+      <div class="nav-brand-logo">AP</div>
+      <div>
+        <span class="nav-brand-firm">Anderson Perry &amp; Associates</span>
+        <span class="nav-brand-dept">GIS Services</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="why-ap.html">Why AP</a></li>
+      <li><a href="approach.html">Our Approach</a></li>
+      <li><a href="who-benefits.html">Who Benefits</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="clients.html">Our Clients</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="get-started.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu"><i class="ti ti-menu-2"></i></button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="why-ap.html">Why AP for GIS</a><a href="approach.html">Our Approach</a><a href="who-benefits.html">Who Benefits</a><a href="services.html">Our Services</a><a href="clients.html">Our Clients</a><a href="resources.html">Resources</a><a href="get-started.html">Get Started</a>
+  </div>
+</nav>
+
+<main class="page-body">
+
+<div class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow">Our Services</p>
+    <h1 class="hero-h1">Every service AP offers — <span>and how they connect.</span></h1>
+    <p class="hero-sub">Seventeen discrete services organized into three tiers. Click any block to see exactly what it does, how it works, and what it requires. Everything starts with the foundation.</p>
+    <div class="hero-actions">
+      <a href="get-started.html" class="btn btn--primary"><i class="ti ti-calendar"></i> Talk to Rusty about your system</a>
+      <a href="resources.html" class="btn btn--ghost">Self-assessment tool</a>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+
+    <p style="font-size:14px;line-height:1.7;color:var(--text-2);max-width:640px;margin-bottom:1.25rem">The diagram below shows how AP's services are structured. The foundation row must come first — every other capability depends on it. The data integration tier enriches planning and administrative tools. The bolt-on row is the flexible menu you draw from based on your priorities. <strong style="color:var(--text-1)">Click any block for full details.</strong></p>
+
+    <!-- Legend -->
+    <div class="svc-legend">
+      <div class="leg-item"><div class="leg-sq" style="background:var(--fn-bg);border:.5px solid var(--fn-bd)"></div>Foundation</div>
+      <div class="leg-item"><div class="leg-sq" style="background:var(--d-bg);border:.5px solid var(--d-bd)"></div>Third-party data</div>
+      <div class="leg-item"><div class="leg-sq" style="background:var(--w-bg);border:.5px solid var(--w-bd)"></div>Water system</div>
+      <div class="leg-item"><div class="leg-sq" style="background:var(--g-bg);border:.5px solid var(--g-bd)"></div>Wastewater &amp; stormwater</div>
+      <div class="leg-item"><div class="leg-sq" style="background:var(--a-bg);border:.5px solid var(--a-bd)"></div>City administration</div>
+    </div>
+
+    <!-- The interactive diagram -->
+    <div class="services-diagram" id="services-diagram">
+
+      <!-- Bolt-ons -->
+      <div class="svc-tier-head"><i class="ti ti-puzzle"></i>Bolt-on capabilities — add in any order, after the foundation is complete</div>
+
+      <!-- Water bolt-ons -->
+      <div class="svc-row">
+        <div class="svc-block" style="background:var(--w-bg);color:var(--w-dk)" id="sblk-valve-exercising" onclick="svcSelect('valve-exercising')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--w-bd)"></div><div class="svc-stud" style="background:var(--w-bd)"></div></div>
+          <div class="svc-block-label">Valve exercising</div>
+        </div>
+        <div class="svc-block" style="background:var(--w-bg);color:var(--w-dk)" id="sblk-hydrant-testing" onclick="svcSelect('hydrant-testing')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--w-bd)"></div><div class="svc-stud" style="background:var(--w-bd)"></div></div>
+          <div class="svc-block-label">Hydrant flow testing</div>
+        </div>
+        <div class="svc-block" style="background:var(--w-bg);color:var(--w-dk)" id="sblk-hydrant-flushing" onclick="svcSelect('hydrant-flushing')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--w-bd)"></div><div class="svc-stud" style="background:var(--w-bd)"></div></div>
+          <div class="svc-block-label">Hydrant flushing</div>
+        </div>
+        <div class="svc-block" style="background:var(--w-bg);color:var(--w-dk)" id="sblk-tv-inspection" onclick="svcSelect('tv-inspection')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--w-bd)"></div><div class="svc-stud" style="background:var(--w-bd)"></div></div>
+          <div class="svc-block-label">TV pipe inspections</div>
+        </div>
+        <!-- WW bolt-ons -->
+        <div class="svc-block" style="background:var(--g-bg);color:var(--g-dk)" id="sblk-line-flushing" onclick="svcSelect('line-flushing')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--g-bd)"></div><div class="svc-stud" style="background:var(--g-bd)"></div></div>
+          <div class="svc-block-label">Line flushing</div>
+        </div>
+        <div class="svc-block" style="background:var(--g-bg);color:var(--g-dk)" id="sblk-manhole-inspection" onclick="svcSelect('manhole-inspection')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--g-bd)"></div><div class="svc-stud" style="background:var(--g-bd)"></div></div>
+          <div class="svc-block-label">Manhole inspections</div>
+        </div>
+        <div class="svc-block" style="background:var(--g-bg);color:var(--g-dk)" id="sblk-catch-basin" onclick="svcSelect('catch-basin')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--g-bd)"></div><div class="svc-stud" style="background:var(--g-bd)"></div></div>
+          <div class="svc-block-label">Catch basin cleaning</div>
+        </div>
+        <!-- Admin bolt-ons -->
+        <div class="svc-block" style="background:var(--a-bg);color:var(--a-dk)" id="sblk-taxlot-notify" onclick="svcSelect('taxlot-notify')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--a-bd)"></div><div class="svc-stud" style="background:var(--a-bd)"></div></div>
+          <div class="svc-block-label">Taxlot notifications</div>
+        </div>
+        <div class="svc-block" style="background:var(--a-bg);color:var(--a-dk)" id="sblk-citizen-maps" onclick="svcSelect('citizen-maps')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--a-bd)"></div><div class="svc-stud" style="background:var(--a-bd)"></div></div>
+          <div class="svc-block-label">Citizen engagement maps</div>
+        </div>
+        <div class="svc-block" style="background:var(--a-bg);color:var(--a-dk)" id="sblk-dashboards" onclick="svcSelect('dashboards')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--a-bd)"></div><div class="svc-stud" style="background:var(--a-bd)"></div></div>
+          <div class="svc-block-label">Reporting dashboards</div>
+        </div>
+      </div>
+
+      <!-- Data integration divider -->
+      <div class="svc-divider"><div class="svc-divider-line"></div><div class="svc-divider-text">Third-party data integration — refreshed quarterly</div><div class="svc-divider-line"></div></div>
+      <div class="svc-row">
+        <div class="svc-block" style="background:var(--d-bg);color:var(--d-dk)" id="sblk-taxlots" onclick="svcSelect('taxlots')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div></div>
+          <div class="svc-block-label">County tax lots</div>
+        </div>
+        <div class="svc-block" style="background:var(--d-bg);color:var(--d-dk)" id="sblk-zoning" onclick="svcSelect('zoning')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div></div>
+          <div class="svc-block-label">Zoning &amp; land use</div>
+        </div>
+        <div class="svc-block" style="background:var(--d-bg);color:var(--d-dk)" id="sblk-fema" onclick="svcSelect('fema')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div></div>
+          <div class="svc-block-label">FEMA floodplains</div>
+        </div>
+        <div class="svc-block" style="background:var(--d-bg);color:var(--d-dk)" id="sblk-citylimits" onclick="svcSelect('citylimits')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div><div class="svc-stud" style="background:var(--d-bd)"></div></div>
+          <div class="svc-block-label">City limits &amp; UGB</div>
+        </div>
+      </div>
+
+      <!-- Foundation divider -->
+      <div class="svc-divider"><div class="svc-divider-line"></div><div class="svc-divider-text">Foundation — all three required before anything else</div><div class="svc-divider-line"></div></div>
+      <div class="svc-row">
+        <div class="svc-block" style="background:var(--fn-bg);color:var(--fn-dk)" id="sblk-arcgis-setup" onclick="svcSelect('arcgis-setup')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--fn-bd)"></div><div class="svc-stud" style="background:var(--fn-bd)"></div><div class="svc-stud" style="background:var(--fn-bd)"></div></div>
+          <div class="svc-block-label">ArcGIS Online setup &amp; administration</div>
+        </div>
+        <div class="svc-block" style="background:var(--fn-bg);color:var(--fn-dk)" id="sblk-db-templates" onclick="svcSelect('db-templates')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--fn-bd)"></div><div class="svc-stud" style="background:var(--fn-bd)"></div><div class="svc-stud" style="background:var(--fn-bd)"></div></div>
+          <div class="svc-block-label">Standardized database templates</div>
+        </div>
+        <div class="svc-block" style="background:var(--fn-bg);color:var(--fn-dk)" id="sblk-asset-inventory" onclick="svcSelect('asset-inventory')">
+          <div class="svc-studs"><div class="svc-stud" style="background:var(--fn-bd)"></div><div class="svc-stud" style="background:var(--fn-bd)"></div><div class="svc-stud" style="background:var(--fn-bd)"></div></div>
+          <div class="svc-block-label">High-accuracy GPS asset inventory</div>
+        </div>
+      </div>
+
+      <div class="svc-base">AP Annual Management Agreement — the foundation everything runs on</div>
+
+      <!-- Detail panel — filled by JS -->
+      <div class="svc-detail bd-detail-panel" id="block-detail">
+        <div class="svc-detail-placeholder"><i class="ti ti-hand-click"></i>Select any service block above to see full details</div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;margin-top:1rem">
+      <a href="get-started.html" class="btn btn--primary"><i class="ti ti-arrow-right"></i> Talk to Rusty about your system</a>
+      <a href="resources.html" style="font-size:13px;font-weight:500;color:var(--w-md);display:inline-flex;align-items:center;gap:4px">Take the self-assessment <i class="ti ti-arrow-right" style="font-size:11px"></i></a>
+    </div>
+
+  </div>
+</div>
+
+<!-- Pricing anchor -->
+<div class="section section--slate">
+  <div class="container" style="max-width:840px">
+    <p class="section-eyebrow">Pricing</p>
+    <h2 class="section-title">Startup + annual management. No surprises.</h2>
+    <p class="section-sub">AP GIS is a managed service — you pay once to get the foundation in place, then a predictable annual fee to keep it running. Bolt-ons are typically scoped and priced separately as time-and-materials.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-bottom:1rem">
+      <div class="card" style="padding:1.25rem">
+        <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);margin-bottom:.35rem">Startup cost</div>
+        <div style="font-size:28px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">$20–40K</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Per utility system. Includes ArcGIS setup, database templates, and initial GPS asset inventory.</div>
+      </div>
+      <div class="card" style="padding:1.25rem">
+        <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);margin-bottom:.35rem">Annual management fee</div>
+        <div style="font-size:28px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">~$5K/yr</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Account administration, quarterly data updates, staff training, QA/QC, and ongoing support.</div>
+      </div>
+      <div class="card" style="padding:1.25rem">
+        <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);margin-bottom:.35rem">Bolt-on capabilities</div>
+        <div style="font-size:28px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">T&amp;M</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Scoped per project. Most bolt-ons require 8–24 hours of setup. Rusty provides estimates at no cost.</div>
+      </div>
+    </div>
+    <div style="background:var(--amber-bg);border-radius:var(--r-md);padding:.85rem 1.1rem;font-size:13px;color:var(--text-2);line-height:1.6">
+      <strong style="color:var(--text-1)">The annual management fee is less than the cost of one part-time employee</strong> — and it covers the full technical overhead of keeping your GIS system current, accurate, and staffed by experts. Your team uses the system; AP keeps it running.
+    </div>
+  </div>
+</div>
+
+<!-- Rusty CTA -->
+<div class="section">
+  <div class="container" style="max-width:840px">
+    <div class="rusty-card">
+      <div class="rc-top">
+        <div class="rc-avatar">RM</div>
+        <div>
+          <div class="rc-name">Rusty Merritt — GIS Director</div>
+          <div class="rc-role">Anderson Perry &amp; Associates, Inc.</div>
+          <div class="rc-creds">29 years GIS experience &middot; ESRI Business Partner &middot; ~40 municipal clients</div>
+        </div>
+      </div>
+      <div class="rc-bottom">
+        <div class="rc-tagline"><strong>Not sure which services make sense for your situation?</strong> That's exactly what the discovery call is for. Rusty will ask about your system, your staff, and your most pressing problems — then tell you honestly what GIS can and can't solve.</div>
+        <div class="rc-actions">
+          <a href="mailto:rmerrit@andersonperry.com" class="btn btn--primary"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a>
+          <a href="clients.html" class="btn btn--ghost"><i class="ti ti-map"></i> See who's already using this</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand-name">Anderson Perry &amp; Associates, Inc.</div><div class="footer-brand-sub">Civil engineering for Eastern Oregon and Washington municipalities since 1975. GIS services program established 2016.</div><div class="footer-contact"><a href="mailto:rmerrit@andersonperry.com"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a><a href="https://www.andersonperry.com" target="_blank" rel="noopener"><i class="ti ti-world"></i> andersonperry.com</a></div></div><div><div class="footer-col-title">GIS Services</div><ul class="footer-links"><li><a href="why-ap.html">Why AP for GIS</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="who-benefits.html">Who Benefits</a></li><li><a href="services.html">Our Services</a></li><li><a href="clients.html">Our Clients</a></li><li><a href="resources.html">Resources</a></li><li><a href="get-started.html">Get Started</a></li></ul></div><div><div class="footer-col-title">AP Offices</div><ul class="footer-links"><li><a href="#">La Grande, OR (HQ)</a></li><li><a href="#">Pendleton, OR</a></li><li><a href="#">Baker City, OR</a></li><li><a href="#">Walla Walla, WA</a></li><li><a href="#">Kennewick, WA</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">&copy; 2025 Anderson Perry &amp; Associates, Inc. All rights reserved.</span><span class="footer-copy">ESRI Authorized Business Partner</span></div></footer>
+
+</div>
+<script src="js/main.js"></script>
+<script>
+// Services page diagram — uses blockData and renderBlockDetail from main.js
+var svcCurrent = null;
+
+function svcSelect(id) {
+  // Reset all blocks
+  document.querySelectorAll('.svc-block').forEach(function(b) {
+    b.classList.remove('svc-selected','svc-dimmed');
+  });
+  var detail = document.getElementById('block-detail');
+  if (svcCurrent === id) {
+    svcCurrent = null;
+    detail.classList.remove('bd-visible');
+    detail.innerHTML = '<div class="svc-detail-placeholder"><i class="ti ti-hand-click"></i>Select any service block above to see full details</div>';
+    return;
+  }
+  // Dim all, highlight selected
+  document.querySelectorAll('.svc-block').forEach(function(b) { b.classList.add('svc-dimmed'); });
+  var sel = document.getElementById('sblk-' + id);
+  if (sel) { sel.classList.remove('svc-dimmed'); sel.classList.add('svc-selected'); }
+  svcCurrent = id;
+  renderBlockDetail(id);  // writes to block-detail and adds bd-visible
+  setTimeout(function(){ detail.scrollIntoView({behavior:'smooth',block:'nearest'}); }, 60);
+}
+</script>
+</body>
+</html>

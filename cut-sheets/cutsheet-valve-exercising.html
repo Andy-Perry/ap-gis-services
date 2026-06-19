@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valve Exercising — AP GIS Cut Sheet</title>
+<link rel="stylesheet" href="cutsheet-base.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+<button class="print-btn no-print" onclick="window.print()"><i class="ti ti-printer"></i> Print / Save PDF</button>
+
+  <!-- ══ FRONT PAGE ══ -->
+  <div class="page">
+
+    <div class="cs-header cs-header--water">
+      <div class="cs-pre">Water system capability</div>
+      <div class="cs-title">Valve Exercising</div>
+      <div class="cs-oneliner">Track every valve turn from a phone. Records sync to your database automatically — no clipboards, no data entry, no gaps.</div>
+      <div class="cs-dept-row">
+        <span class="cs-dept-tag">Public Works</span>
+        <span class="cs-dept-tag">City Administration</span>
+        <span class="cs-dept-tag">City Council</span>
+      </div>
+    </div>
+
+    <div class="cs-body">
+
+      <!-- Before / after — full width -->
+      <div class="cs-full">
+        <div class="cs-sec-label"><i class="ti ti-arrows-left-right"></i>What changes</div>
+        <div class="cs-ba">
+          <div class="cs-ba-col before">
+            <div class="cs-ba-col-label"><i class="ti ti-x"></i>Before</div>
+            <div class="cs-ba-item"><i class="ti ti-notebook"></i><span>Paper logs and spreadsheets that go missing or stay incomplete</span></div>
+            <div class="cs-ba-item"><i class="ti ti-clock"></i><span>Data entry back at the office after every field session</span></div>
+            <div class="cs-ba-item"><i class="ti ti-user-question"></i><span>No way to show council which valves have been done</span></div>
+            <div class="cs-ba-item"><i class="ti ti-calendar-off"></i><span>Last exercise date unknown for most valves in the system</span></div>
+          </div>
+          <div class="cs-ba-col after">
+            <div class="cs-ba-col-label"><i class="ti ti-check"></i>With AP GIS</div>
+            <div class="cs-ba-item"><i class="ti ti-device-mobile"></i><strong>Log from the field</strong><span>tap the valve on a map, fill a 30-second form, done</span></div>
+            <div class="cs-ba-item"><i class="ti ti-refresh"></i><strong>Instant sync</strong><span>records in the database before your crew gets back to the truck</span></div>
+            <div class="cs-ba-item"><i class="ti ti-chart-bar"></i><strong>Live dashboard</strong><span>council sees completion rate without a staff report</span></div>
+            <div class="cs-ba-item"><i class="ti ti-history"></i><strong>Full history</strong><span>every valve's complete exercise record, searchable from any device</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- How it works -->
+      <div class="cs-left">
+        <div class="cs-sec-label"><i class="ti ti-list-numbers"></i>How it works</div>
+        <ol class="cs-steps">
+          <li><span class="cs-step-num">1</span><span>Field crew opens ESRI Field Maps on their phone and navigates to the valve location on the map.</span></li>
+          <li><span class="cs-step-num">2</span><span>They tap the valve, log the number of turns, condition rating, and any notes in a pre-built form.</span></li>
+          <li><span class="cs-step-num">3</span><span>The record syncs to the database automatically — no office data entry step.</span></li>
+          <li><span class="cs-step-num">4</span><span>AP configures a dashboard showing total valves, last-exercised dates, and program completion percentage.</span></li>
+          <li><span class="cs-step-num">5</span><span>Supervisors and council view program status from any browser at any time — no staff report required.</span></li>
+        </ol>
+      </div>
+
+      <!-- Baker City example -->
+      <div class="cs-right">
+        <div class="cs-sec-label"><i class="ti ti-map-pin"></i>In practice</div>
+        <div class="cs-example" style="background:var(--w-bg);border-color:var(--w-md)">
+          <div class="cs-example-city" style="color:var(--w-dk)">Baker City, OR &mdash; Water system</div>
+          <p>Baker City began valve exercising with AP GIS over five years ago. Their crew uses Field Maps in the field during every exercise session — logging turns, condition, and notes directly from the phone.</p>
+          <div class="cs-stats">
+            <div class="cs-stat">
+              <div class="cs-stat-num" style="color:var(--w-md)">8,000+</div>
+              <div class="cs-stat-label">Valve inspection records logged</div>
+            </div>
+            <div class="cs-stat">
+              <div class="cs-stat-num" style="color:var(--w-md)">5+</div>
+              <div class="cs-stat-label">Years of continuous data</div>
+            </div>
+            <div class="cs-stat">
+              <div class="cs-stat-num" style="color:var(--w-md)">0</div>
+              <div class="cs-stat-label">Paper forms used</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem statement -->
+      <div class="cs-full">
+        <div class="cs-sec-label"><i class="ti ti-alert-circle"></i>The problem this solves</div>
+        <div class="cs-problem">
+          <p>Annual valve exercising programs run on paper logs lose data, create gaps in the maintenance record, and make it impossible to demonstrate compliance or program completion to council or state agencies. When the person who kept the paper log leaves, the history goes with them. <strong>GIS valve exercising turns a compliance obligation into a searchable, permanent system of record.</strong></p>
+        </div>
+      </div>
+
+      <!-- Prerequisites and pricing in two columns -->
+      <div class="cs-left">
+        <div class="cs-sec-label"><i class="ti ti-layers-subtract"></i>Required first</div>
+        <div class="cs-prereqs">
+          <span class="cs-prereq-chip">ArcGIS Online setup</span>
+          <span class="cs-prereq-chip">Database templates</span>
+          <span class="cs-prereq-chip">Asset inventory</span>
+        </div>
+      </div>
+
+      <div class="cs-right">
+        <div class="cs-sec-label"><i class="ti ti-coin"></i>Typical cost</div>
+        <div class="cs-price-bar">
+          <i class="ti ti-coin cs-price-icon"></i>
+          <div class="cs-price-text">Setup is scoped as time-and-materials — most valve exercising deployments run <strong>8–16 hours of AP configuration time</strong>. Included in annual management thereafter.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cs-footer">
+      <div class="cs-footer-brand"><span>Anderson Perry &amp; Associates</span> &middot; GIS Services</div>
+      <div class="cs-footer-esri"><i class="ti ti-shield-check"></i> ESRI Authorized Business Partner</div>
+      <div class="cs-footer-pg">1 of 2</div>
+    </div>
+
+  </div>
+
+  <!-- ══ BACK PAGE: GET STARTED ══ -->
+  <div class="page">
+
+    <div class="back-header">
+      <div class="back-header-eyebrow">Anderson Perry &amp; Associates — GIS Services</div>
+      <div class="back-header-title">The first step is a 30-minute conversation.</div>
+      <div class="back-header-sub">No technical preparation required. No commitment expected. Tell Rusty what you're managing and what's not working — he'll ask the right questions and give you an honest assessment of whether AP GIS is the right fit.</div>
+    </div>
+
+    <div class="back-body">
+
+      <!-- Rusty card -->
+      <div class="back-rusty">
+        <div class="back-rusty-avatar"><div class="back-rusty-initials">RM</div></div>
+        <div class="back-rusty-body">
+          <div class="back-rusty-name">Rusty Merritt &mdash; GIS Director</div>
+          <div class="back-rusty-title">Anderson Perry &amp; Associates, Inc. &middot; La Grande, OR</div>
+          <div class="back-rusty-creds">29 years GIS experience &middot; 20 years own GIS firm &middot; ESRI Authorized Business Partner &middot; ~40 active clients &middot; B.S. Natural Resources, University of Maine</div>
+          <div class="back-rusty-contact">
+            <div class="back-contact-item"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</div>
+            <div class="back-contact-item"><i class="ti ti-world"></i> andersonperry.com/gis</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Starting point section label + 3 cards -->
+      <div style="grid-column:1 / -1">
+        <div style="font-size:9px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--text-3);margin-bottom:.08in">Where are you starting from? &mdash; AP meets you where you are</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.14in">
+          <div class="back-start-card">
+            <div class="back-start-icon"><i class="ti ti-file-off" style="color:var(--text-3)"></i></div>
+            <div class="back-start-title">Starting from nothing</div>
+            <div class="back-start-body">No GIS account, no digital maps, no database. Paper maps and one person who knows the system. This is exactly where most AP clients start — AP builds everything from scratch.</div>
+          </div>
+          <div class="back-start-card">
+            <div class="back-start-icon"><i class="ti ti-database-off" style="color:var(--text-3)"></i></div>
+            <div class="back-start-title">Tried and stalled</div>
+            <div class="back-start-body">An ArcGIS account that's barely used, data that may be incomplete, no one managing it. AP audits what you have and builds from there — nothing gets discarded unnecessarily.</div>
+          </div>
+          <div class="back-start-card">
+            <div class="back-start-icon"><i class="ti ti-layers" style="color:var(--g-md)"></i></div>
+            <div class="back-start-title">Have a foundation</div>
+            <div class="back-start-body">A working GIS system and ready to add field operations, dashboards, or public maps. AP scopes exactly what it takes to add the next capability.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Journey steps -->
+      <div class="back-journey">
+        <div class="back-journey-title">Typical startup sequence &mdash; 60 to 90 days from first call to live system</div>
+        <div class="back-steps-row">
+          <div class="back-step"><div class="back-step-dot">1</div><div class="back-step-label">Discovery call</div><div class="back-step-sub">30 min &middot; free</div></div>
+          <div class="back-step"><div class="back-step-dot">2</div><div class="back-step-label">Proposal</div><div class="back-step-sub">Within 1 week</div></div>
+          <div class="back-step"><div class="back-step-dot">3</div><div class="back-step-label">Account setup</div><div class="back-step-sub">Days 7&ndash;14</div></div>
+          <div class="back-step"><div class="back-step-dot">4</div><div class="back-step-label">Templates deployed</div><div class="back-step-sub">Days 14&ndash;30</div></div>
+          <div class="back-step"><div class="back-step-dot">5</div><div class="back-step-label">Field inventory</div><div class="back-step-sub">Days 30&ndash;75</div></div>
+          <div class="back-step"><div class="back-step-dot" style="background:var(--g-md)">&#10003;</div><div class="back-step-label">Live system</div><div class="back-step-sub">Day ~75&ndash;90</div></div>
+        </div>
+      </div>
+
+      <!-- Cost table -->
+      <div class="back-cost-table">
+        <div class="back-cost-header">
+          <span>What it costs</span>
+          <span>Typical range</span>
+        </div>
+        <div class="back-cost-row">
+          <div class="back-cost-label">
+            <strong>Typical Startup Cost*</strong>
+            <small>One-time capital investment &mdash; ArcGIS setup, database templates, GPS asset inventory</small>
+          </div>
+          <div class="back-cost-amount">$20,000&ndash;$40,000<small>per utility system</small></div>
+        </div>
+        <div class="back-cost-row">
+          <div class="back-cost-label">
+            <strong>AP Annual Management Fee</strong>
+            <small>Account admin, data updates, staff training, QA/QC, ongoing support</small>
+          </div>
+          <div class="back-cost-amount">~$5,000<small>per year</small></div>
+        </div>
+        <div class="back-cost-row">
+          <div class="back-cost-label">
+            <strong>Your ESRI License</strong>
+            <small>One named user license paid directly to ESRI &mdash; you retain account ownership</small>
+          </div>
+          <div class="back-cost-amount">~$500&ndash;700<small>per year</small></div>
+        </div>
+        <div class="back-cost-total-row">
+          <div class="back-cost-total-label">
+            Total ongoing ownership
+            <small>AP management + ESRI license combined</small>
+          </div>
+          <div class="back-cost-total-amount">Under $700/mo<small>~$460&ndash;480/month</small></div>
+        </div>
+      </div>
+
+      <!-- ROI callout -->
+      <div class="back-roi">
+        <i class="ti ti-trending-up back-roi-icon"></i>
+        <div class="back-roi-body">
+          <div class="back-roi-title">The return is real &mdash; and measurable.</div>
+          <div class="back-roi-text">Baker City's crew eliminated roughly 30 minutes of paperwork per valve exercise session. At 200 sessions per year, that's <strong>100 hours of field crew time recovered annually</strong> &mdash; worth $2,500 at $25/hr. That alone covers more than half the annual management fee. Add notification prep, reporting, and new-hire onboarding time saved and the investment pays for itself in the first year for most cities.</div>
+        </div>
+      </div>
+
+      <!-- Support callout -->
+      <div class="back-support">
+        <div class="back-support-badge">
+          <i class="ti ti-headset"></i>
+          <div class="back-support-badge-label">Direct<br>access</div>
+        </div>
+        <div class="back-support-body">
+          <div class="back-support-title">Your AP GIS team is reachable during business hours &mdash; not a help desk queue.</div>
+          <div class="back-support-detail"><i class="ti ti-clock"></i><span><strong>Under 30 minutes</strong> typical response time, 8&ndash;5 M&ndash;F</span></div>
+          <div class="back-support-detail"><i class="ti ti-user-check"></i><span><strong>Same team</strong> who built and knows your system</span></div>
+          <div class="back-support-detail"><i class="ti ti-tools"></i><span><strong>Questions, issues, and requests</strong> all handled directly</span></div>
+          <div class="back-support-detail"><i class="ti ti-device-mobile-off"></i><span><strong>No tickets, no queues,</strong> no troubleshooting on your own</span></div>
+        </div>
+      </div>
+
+      <!-- QR row (inside grid) -->
+      <div style="grid-column:1 / -1;display:flex;justify-content:flex-end">
+        <div class="back-qr-wrap">
+          <div class="back-qr-box"><i class="ti ti-qrcode" style="font-size:20px;color:var(--bd-2)"></i><span>QR code<br>placeholder</span></div>
+          <div class="back-qr-label">Scan to visit<br>AP GIS online</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footnote anchored above footer — always visible -->
+    <div class="back-footnote-strip">* Startup cost varies based on number of connections, utility systems included, and whether field inventory is performed by your crew or AP technicians. AP provides a no-cost scoped proposal after the discovery call.</div>
+
+    <div class="back-footer">
+      <div class="back-footer-text">Anderson Perry &amp; Associates, Inc. &middot; Civil engineering for Eastern Oregon and Washington municipalities since 1975</div>
+      <div class="back-footer-url">andersonperry.com</div>
+    </div>
+
+  </div>
+
+</body>
+</html>

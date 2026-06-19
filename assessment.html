@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIS Readiness Assessment — AP GIS Services</title>
+<meta name="description" content="Eight quick questions to find out where GIS could have the most impact for your city or district. No personal information required.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+<div class="site-wrap">
+
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand" aria-label="AP GIS Services home">
+      <div class="nav-brand-logo">AP</div>
+      <div>
+        <span class="nav-brand-firm">Anderson Perry &amp; Associates</span>
+        <span class="nav-brand-dept">GIS Services</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="why-ap.html">Why AP</a></li>
+      <li><a href="approach.html">Our Approach</a></li>
+      <li><a href="who-benefits.html">Who Benefits</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="clients.html">Our Clients</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="get-started.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <i class="ti ti-menu-2"></i>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav" role="navigation">
+    <a href="why-ap.html">Why AP for GIS</a>
+    <a href="approach.html">Our Approach</a>
+    <a href="who-benefits.html">Who Benefits</a>
+    <a href="services.html">Our Services</a>
+    <a href="clients.html">Our Clients</a>
+    <a href="resources.html">Resources</a>
+    <a href="get-started.html">Get Started</a>
+  </div>
+</nav>
+
+<main class="page-body">
+
+<div class="page-hero page-hero--slim">
+  <div class="container">
+    <p class="hero-eyebrow"><a href="resources.html" style="color:rgba(255,255,255,.5);text-decoration:none">Resources</a> &rsaquo; Self-Assessment</p>
+    <h1 class="hero-h1">Is your city a good candidate for GIS?</h1>
+    <p class="hero-sub">Eight quick questions about your current situation. The assessment scores your responses and tells you where GIS would likely have the most impact — and what a realistic starting point looks like. Under 3 minutes. No personal information required.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container" style="max-width:720px">
+
+    <div class="assess-shell">
+      <div class="assess-head">
+        <div class="assess-head-title">AP GIS Readiness Assessment</div>
+        <div class="assess-head-sub">8 questions &middot; Under 3 minutes &middot; No personal information required</div>
+      </div>
+      <div class="assess-body" id="assess-body">
+
+        <!-- Q1 -->
+        <div class="q-block">
+          <div class="q-num">Question 1 of 8</div>
+          <div class="q-text">How confident is your field crew in finding buried assets (valves, manholes, clean-outs) without making calls to more experienced staff?</div>
+          <div class="scale-row" id="q1">
+            <button class="scale-btn" onclick="assessRate('q1',1,this)">1</button>
+            <button class="scale-btn" onclick="assessRate('q1',2,this)">2</button>
+            <button class="scale-btn" onclick="assessRate('q1',3,this)">3</button>
+            <button class="scale-btn" onclick="assessRate('q1',4,this)">4</button>
+            <button class="scale-btn" onclick="assessRate('q1',5,this)">5</button>
+          </div>
+          <div class="scale-ends"><span>Very low confidence</span><span>Very high confidence</span></div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="q-block">
+          <div class="q-num">Question 2 of 8</div>
+          <div class="q-text">How much time does your staff spend each week on maintenance record-keeping (paper logs, spreadsheets, data entry after field work)?</div>
+          <div class="scale-row" id="q2">
+            <button class="scale-btn" onclick="assessRate('q2',1,this)">1</button>
+            <button class="scale-btn" onclick="assessRate('q2',2,this)">2</button>
+            <button class="scale-btn" onclick="assessRate('q2',3,this)">3</button>
+            <button class="scale-btn" onclick="assessRate('q2',4,this)">4</button>
+            <button class="scale-btn" onclick="assessRate('q2',5,this)">5</button>
+          </div>
+          <div class="scale-ends"><span>Very little (1&ndash;2 hrs)</span><span>Significant (5+ hrs)</span></div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="q-block">
+          <div class="q-num">Question 3 of 8</div>
+          <div class="q-text">How easy is it for your city to produce compliance documentation (maintenance records, inspection histories) when DEQ or state agencies request it?</div>
+          <div class="scale-row" id="q3">
+            <button class="scale-btn" onclick="assessRate('q3',1,this)">1</button>
+            <button class="scale-btn" onclick="assessRate('q3',2,this)">2</button>
+            <button class="scale-btn" onclick="assessRate('q3',3,this)">3</button>
+            <button class="scale-btn" onclick="assessRate('q3',4,this)">4</button>
+            <button class="scale-btn" onclick="assessRate('q3',5,this)">5</button>
+          </div>
+          <div class="scale-ends"><span>Very difficult (days of prep)</span><span>Very easy (instantly available)</span></div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="q-block">
+          <div class="q-num">Question 4 of 8</div>
+          <div class="q-text">How often does your city deal with land use notifications that require compiling mailing lists from parcel data?</div>
+          <div class="scale-row" id="q4">
+            <button class="scale-btn" onclick="assessRate('q4',1,this)">1</button>
+            <button class="scale-btn" onclick="assessRate('q4',2,this)">2</button>
+            <button class="scale-btn" onclick="assessRate('q4',3,this)">3</button>
+            <button class="scale-btn" onclick="assessRate('q4',4,this)">4</button>
+            <button class="scale-btn" onclick="assessRate('q4',5,this)">5</button>
+          </div>
+          <div class="scale-ends"><span>Rarely (a few per year)</span><span>Frequently (monthly or more)</span></div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="q-block">
+          <div class="q-num">Question 5 of 8</div>
+          <div class="q-text">In the past five years, has your city lost a skilled operator or field worker whose departure created knowledge gaps in your infrastructure records?</div>
+          <div class="yn-row" id="q5">
+            <button class="yn-btn" onclick="assessYN('q5','yes',this)">Yes</button>
+            <button class="yn-btn" onclick="assessYN('q5','no',this)">No</button>
+            <button class="yn-btn" onclick="assessYN('q5','concern',this)">Not yet, but it's a concern</button>
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="q-block">
+          <div class="q-num">Question 6 of 8</div>
+          <div class="q-text">When your council or administration asks about maintenance program status (e.g. &ldquo;how many hydrants were flushed this year?&rdquo;), how quickly can your department respond with accurate data?</div>
+          <div class="scale-row" id="q6">
+            <button class="scale-btn" onclick="assessRate('q6',1,this)">1</button>
+            <button class="scale-btn" onclick="assessRate('q6',2,this)">2</button>
+            <button class="scale-btn" onclick="assessRate('q6',3,this)">3</button>
+            <button class="scale-btn" onclick="assessRate('q6',4,this)">4</button>
+            <button class="scale-btn" onclick="assessRate('q6',5,this)">5</button>
+          </div>
+          <div class="scale-ends"><span>Takes days of preparation</span><span>Available within minutes</span></div>
+        </div>
+
+        <!-- Q7 -->
+        <div class="q-block">
+          <div class="q-num">Question 7 of 8</div>
+          <div class="q-text">Does your city operate more than one type of utility system (e.g. both water and wastewater, or water and stormwater)?</div>
+          <div class="yn-row" id="q7">
+            <button class="yn-btn" onclick="assessYN('q7','yes',this)">Yes &mdash; multiple systems</button>
+            <button class="yn-btn" onclick="assessYN('q7','no',this)">No &mdash; one system only</button>
+          </div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="q-block">
+          <div class="q-num">Question 8 of 8</div>
+          <div class="q-text">Does your city currently have a staff member with dedicated GIS training who actively maintains your GIS system?</div>
+          <div class="yn-row" id="q8">
+            <button class="yn-btn" onclick="assessYN('q8','yes',this)">Yes &mdash; dedicated GIS staff</button>
+            <button class="yn-btn" onclick="assessYN('q8','no',this)">No &mdash; no dedicated GIS person</button>
+          </div>
+        </div>
+
+      </div>
+      <div class="assess-footer">
+        <div class="assess-note" id="assess-note">Answer all 8 questions to see your results.</div>
+        <button class="btn btn--primary" id="assess-submit" onclick="showAssessResult()" disabled style="opacity:.4">See my results</button>
+      </div>
+
+      <!-- Result panel -->
+      <div class="result-panel" id="result-panel">
+        <div class="rp-score-row">
+          <div class="rp-circle" id="rp-circle">&mdash;</div>
+          <div>
+            <div class="rp-title" id="rp-title"></div>
+            <div class="rp-sub" id="rp-sub"></div>
+          </div>
+        </div>
+        <div class="rp-reco" id="rp-reco"></div>
+        <div class="rp-actions">
+          <a href="get-started.html" class="btn btn--primary"><i class="ti ti-calendar"></i> Talk to Rusty about your results</a>
+          <button class="rp-reset" onclick="resetAssess()">Retake the assessment</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to resources -->
+    <div style="margin-top:1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem">
+      <a href="resources.html" style="font-size:13px;font-weight:500;color:var(--w-md);display:inline-flex;align-items:center;gap:4px;text-decoration:none">
+        <i class="ti ti-arrow-left" style="font-size:12px"></i> Back to Resources
+      </a>
+      <a href="resources.html#faq" style="font-size:13px;font-weight:500;color:var(--w-md);display:inline-flex;align-items:center;gap:4px;text-decoration:none">
+        View the FAQ <i class="ti ti-arrow-right" style="font-size:12px"></i>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand-name">Anderson Perry &amp; Associates, Inc.</div><div class="footer-brand-sub">Civil engineering for Eastern Oregon and Washington municipalities since 1975. GIS services program established 2016.</div><div class="footer-contact"><a href="mailto:rmerrit@andersonperry.com"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a><a href="https://www.andersonperry.com" target="_blank" rel="noopener"><i class="ti ti-world"></i> andersonperry.com</a></div></div><div><div class="footer-col-title">GIS Services</div><ul class="footer-links"><li><a href="why-ap.html">Why AP for GIS</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="who-benefits.html">Who Benefits</a></li><li><a href="services.html">Our Services</a></li><li><a href="clients.html">Our Clients</a></li><li><a href="resources.html">Resources</a></li><li><a href="get-started.html">Get Started</a></li></ul></div><div><div class="footer-col-title">AP Offices</div><ul class="footer-links"><li><a href="#">La Grande, OR (HQ)</a></li><li><a href="#">Pendleton, OR</a></li><li><a href="#">Baker City, OR</a></li><li><a href="#">Walla Walla, WA</a></li><li><a href="#">Kennewick, WA</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">&copy; 2025 Anderson Perry &amp; Associates, Inc. All rights reserved.</span><span class="footer-copy">ESRI Authorized Business Partner</span></div></footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

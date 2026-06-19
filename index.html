@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIS Services for Eastern Oregon & Washington Municipalities — Anderson Perry & Associates</title>
+<meta name="description" content="AP provides managed GIS services for smaller cities and districts in Eastern Oregon and Washington. ~40 municipal clients. Startup from $20K. ~$5K/year to maintain.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+<div class="site-wrap">
+
+<!-- NAV -->
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand" aria-label="AP GIS Services home">
+      <div class="nav-brand-logo">AP</div>
+      <div>
+        <span class="nav-brand-firm">Anderson Perry &amp; Associates</span>
+        <span class="nav-brand-dept">GIS Services</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="why-ap.html">Why AP</a></li>
+      <li><a href="approach.html">Our Approach</a></li>
+      <li><a href="who-benefits.html">Who Benefits</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="clients.html">Our Clients</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="get-started.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <i class="ti ti-menu-2"></i>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav" role="navigation">
+    <a href="why-ap.html">Why AP for GIS</a>
+    <a href="approach.html">Our Approach</a>
+    <a href="who-benefits.html">Who Benefits</a>
+    <a href="services.html">Our Services</a>
+    <a href="clients.html">Our Clients</a>
+    <a href="resources.html">Resources</a>
+    <a href="get-started.html">Get Started</a>
+  </div>
+</nav>
+
+<main class="page-body">
+
+<!-- HERO -->
+<div class="page-hero" style="padding-bottom:0">
+  <div class="container">
+    <p class="hero-eyebrow">Anderson Perry &amp; Associates — GIS Services</p>
+    <h1 class="hero-h1">Municipal GIS built for cities that <span>can't afford to get it wrong.</span></h1>
+    <p class="hero-sub">AP designed its GIS program specifically for smaller cities and districts in Eastern Oregon and Washington — <strong>affordable, managed, and built to last even when staff turns over.</strong></p>
+    <div class="hero-actions">
+      <a href="why-ap.html" class="btn btn--primary"><i class="ti ti-arrow-right"></i> Why AP for GIS</a>
+      <a href="get-started.html" class="btn btn--ghost">Talk to Rusty</a>
+    </div>
+    <div class="proof-strip" style="margin-bottom:1.5rem">
+      <span class="proof-badge"><i class="ti ti-users"></i> ~40 municipal clients</span>
+      <span class="proof-badge"><i class="ti ti-calendar"></i> 29 years GIS experience</span>
+      <span class="proof-badge"><i class="ti ti-map-pin"></i> Eastern OR &amp; WA specialists</span>
+      <span class="proof-badge"><i class="ti ti-shield-check"></i> ESRI Business Partner</span>
+    </div>
+  </div>
+
+  <!-- Client map strip -->
+  <div style="background:rgba(255,255,255,.06);border-top:.5px solid rgba(255,255,255,.1);padding:1rem 0 0">
+    <div class="container">
+      <p style="font-size:10px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.6rem;display:flex;align-items:center;gap:6px">
+        <i class="ti ti-map"></i> Your neighboring cities are probably already on this map — hover any pin
+      </p>
+      <div style="border-radius:var(--r-lg) var(--r-lg) 0 0;overflow:hidden;border:.5px solid rgba(255,255,255,.1);border-bottom:none;position:relative">
+        <svg id="hero-map" viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" aria-label="Map of AP GIS client cities across Eastern Oregon and Washington">
+          <rect width="700" height="200" fill="rgba(255,255,255,0.04)"/>
+          <rect x="15" y="12" width="335" height="176" rx="4" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width=".5"/>
+          <text x="182" y="32" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.28)" font-family="sans-serif">OREGON</text>
+          <rect x="358" y="12" width="327" height="176" rx="4" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width=".5"/>
+          <text x="521" y="32" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.28)" font-family="sans-serif">WASHINGTON</text>
+          <line x1="348" y1="12" x2="348" y2="188" stroke="rgba(255,255,255,0.12)" stroke-width="1" stroke-dasharray="4,3"/>
+          <!-- OR cities -->
+          <g class="map-pin" onmouseenter="showMapTip(event,'Baker City, OR','City','Valve exercising · 8,000+ records','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="122" cy="130" r="6" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="122" cy="130" r="2.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'La Grande, OR','City','Advanced multi-system deployment','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="96" cy="104" r="6" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="96" cy="104" r="2.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Boardman, OR','City','Hydrant flushing · Public maps','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="198" cy="68" r="6" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="198" cy="68" r="2.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Hermiston, OR','City','Full system deployment','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="172" cy="76" r="5" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="172" cy="76" r="2" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Pendleton, OR','City','Water &amp; wastewater','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="150" cy="86" r="5" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="150" cy="86" r="2" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Enterprise, OR','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="72" cy="90" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="72" cy="90" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Stanfield, OR','City','Wastewater system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="183" cy="80" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="183" cy="80" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Burns, OR','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="160" cy="148" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="160" cy="148" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Ontario, OR','City','Water &amp; stormwater','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="280" cy="128" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="280" cy="128" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Vale, OR','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="290" cy="138" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="290" cy="138" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'John Day, OR','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="148" cy="126" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="148" cy="126" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Fossil, OR','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="136" cy="98" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="136" cy="98" r="1.5" fill="#fff"/></g>
+          <!-- OR special districts -->
+          <g class="map-pin" onmouseenter="showMapTip(event,'Irrigon Irrigation District','Irrigation district','Irrigation system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="208" cy="66" r="4" fill="#0F6E56" stroke="#fff" stroke-width="1.5"/><circle cx="208" cy="66" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Umatilla Irrigation District','Irrigation district','Irrigation system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="161" cy="74" r="4" fill="#0F6E56" stroke="#fff" stroke-width="1.5"/><circle cx="161" cy="74" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Malheur Irrigation District','Irrigation district','Irrigation system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="274" cy="140" r="4" fill="#0F6E56" stroke="#fff" stroke-width="1.5"/><circle cx="274" cy="140" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Eastern Oregon Sanitation','Special district','Sanitation district','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="268" cy="118" r="4" fill="#854F0B" stroke="#fff" stroke-width="1.5"/><circle cx="268" cy="118" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Wallowa Lake Sanitation','Special district','Sanitation district','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="68" cy="95" r="4" fill="#854F0B" stroke="#fff" stroke-width="1.5"/><circle cx="68" cy="95" r="1.5" fill="#fff"/></g>
+          <!-- WA cities -->
+          <g class="map-pin" onmouseenter="showMapTip(event,'Walla Walla, WA','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="432" cy="98" r="5" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="432" cy="98" r="2" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Kennewick, WA','City','Multi-system deployment','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="480" cy="76" r="5" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="480" cy="76" r="2" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Pasco, WA','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="490" cy="83" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="490" cy="83" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Prosser, WA','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="510" cy="91" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="510" cy="91" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Connell, WA','City','Water &amp; wastewater','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="530" cy="72" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="530" cy="72" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Dayton, WA','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="458" cy="104" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="458" cy="104" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Waitsburg, WA','City','Water system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="448" cy="110" r="4" fill="#185FA5" stroke="#fff" stroke-width="1.5"/><circle cx="448" cy="110" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Pine Grove Water District','Special district','Well development','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="468" cy="118" r="4" fill="#854F0B" stroke="#fff" stroke-width="1.5"/><circle cx="468" cy="118" r="1.5" fill="#fff"/></g>
+          <g class="map-pin" onmouseenter="showMapTip(event,'Roza Irrigation District','Irrigation district','Irrigation system','hero-tip')" onmouseleave="hideMapTip('hero-tip')"><circle cx="520" cy="83" r="4" fill="#0F6E56" stroke="#fff" stroke-width="1.5"/><circle cx="520" cy="83" r="1.5" fill="#fff"/></g>
+        </svg>
+        <div class="map-tooltip" id="hero-tip"></div>
+      </div>
+      <div style="display:flex;gap:12px;padding:.75rem 0 1rem;flex-wrap:wrap">
+        <div class="ml-item"><div class="ml-dot" style="background:#185FA5"></div>City / municipality</div>
+        <div class="ml-item"><div class="ml-dot" style="background:#0F6E56"></div>Irrigation district</div>
+        <div class="ml-item"><div class="ml-dot" style="background:#854F0B"></div>Special district</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BEFORE / AFTER -->
+<div class="section">
+  <div class="container">
+    <p class="section-eyebrow">The problem AP solves</p>
+    <h2 class="section-title">Most small cities are managing infrastructure the same way they were 30 years ago.</h2>
+    <p class="section-sub">Paper maps. Spreadsheets. Institutional knowledge locked in one person's head. <strong>AP's GIS program changes all of that — without requiring a GIS expert on your staff or an IT department to run it.</strong></p>
+    <div style="border:.5px solid var(--bd-1);border-radius:var(--r-lg);overflow:hidden">
+      <div style="display:grid;grid-template-columns:1fr 1fr">
+        <div style="padding:1.25rem 1.5rem;background:var(--slate);border-right:.5px solid var(--bd-1)">
+          <div style="font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3);margin-bottom:.85rem;display:flex;align-items:center;gap:5px"><i class="ti ti-x"></i> Before AP GIS</div>
+          <div style="display:flex;flex-direction:column;gap:.65rem">
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-file-off" style="flex-shrink:0;margin-top:1px;color:var(--text-3)"></i>Asset locations on paper maps that haven't been updated in years</div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-user-off" style="flex-shrink:0;margin-top:1px;color:var(--text-3)"></i>System knowledge walks out the door when an experienced operator retires</div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-device-mobile-off" style="flex-shrink:0;margin-top:1px;color:var(--text-3)"></i>Field crews calling the office to find a buried valve</div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-report-off" style="flex-shrink:0;margin-top:1px;color:var(--text-3)"></i>Council asks about maintenance progress — it takes days to compile an answer</div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-clock" style="flex-shrink:0;margin-top:1px;color:var(--text-3)"></i>Land use notifications take 2–4 hours to prepare each time</div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-phone" style="flex-shrink:0;margin-top:1px;color:var(--text-3)"></i>Residents call City Hall to ask about zoning and city limits</div>
+          </div>
+        </div>
+        <div style="padding:1.25rem 1.5rem;background:#fff">
+          <div style="font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--g-md);margin-bottom:.85rem;display:flex;align-items:center;gap:5px"><i class="ti ti-check"></i> With AP GIS</div>
+          <div style="display:flex;flex-direction:column;gap:.65rem">
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-map-pin" style="flex-shrink:0;margin-top:1px;color:var(--g-md)"></i><span><strong>Every asset GPS-verified</strong> — find any valve, hydrant, or manhole in seconds from a phone</span></div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-database" style="flex-shrink:0;margin-top:1px;color:var(--g-md)"></i><span><strong>Knowledge lives in the system</strong> — new staff inherit a complete, accurate infrastructure record</span></div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-device-mobile" style="flex-shrink:0;margin-top:1px;color:var(--g-md)"></i><span><strong>Field Maps on every phone</strong> — crews navigate to assets, log inspections, sync to office instantly</span></div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-chart-bar" style="flex-shrink:0;margin-top:1px;color:var(--g-md)"></i><span><strong>Live dashboards</strong> — council sees operational progress without a staff report being compiled</span></div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-clock" style="flex-shrink:0;margin-top:1px;color:var(--g-md)"></i><span><strong>Under 2 minutes</strong> — taxlot notification lists generated automatically from a parcel click</span></div>
+            <div style="display:flex;align-items:flex-start;gap:.6rem;font-size:13.5px;color:var(--text-2)"><i class="ti ti-world" style="flex-shrink:0;margin-top:1px;color:var(--g-md)"></i><span><strong>Public maps on your website</strong> — residents find their own answers 24/7 without calling</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="background:var(--navy);padding:.85rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+        <div style="font-size:13px;color:rgba(255,255,255,.75)"><strong style="color:#fff">Total ongoing cost: under $700/month.</strong> AP management + your ESRI license combined — less than a few hours of overtime, with none of the turnover risk of in-house staff.</div>
+        <a href="why-ap.html" class="btn btn--primary btn--sm">See why AP <i class="ti ti-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- THREE PATH NAV -->
+<div class="section--sm section--slate">
+  <div class="container">
+    <p class="section-eyebrow">Find your starting point</p>
+    <h2 class="section-title" style="margin-bottom:1.25rem">Where would you like to begin?</h2>
+    <div class="grid-3">
+      <a href="why-ap.html" class="card" style="padding:1.25rem;text-decoration:none;display:block">
+        <i class="ti ti-help-circle" style="font-size:22px;color:var(--w-md);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);margin-bottom:.25rem">New to GIS</div>
+        <div style="font-size:14px;font-weight:500;color:var(--text-1);margin-bottom:.35rem">Why is AP the right partner?</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5;margin-bottom:.5rem">Six reasons cities choose AP over trying to figure out GIS on their own.</div>
+        <span style="font-size:12px;font-weight:500;color:var(--w-md);display:flex;align-items:center;gap:3px">Why AP for GIS <i class="ti ti-arrow-right" style="font-size:11px"></i></span>
+      </a>
+      <a href="approach.html" class="card" style="padding:1.25rem;text-decoration:none;display:block">
+        <i class="ti ti-layers" style="font-size:22px;color:var(--g-md);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);margin-bottom:.25rem">Ready to evaluate</div>
+        <div style="font-size:14px;font-weight:500;color:var(--text-1);margin-bottom:.35rem">How does the system actually work?</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5;margin-bottom:.5rem">The foundation-first sequence, what AP manages, and what getting started looks like.</div>
+        <span style="font-size:12px;font-weight:500;color:var(--g-md);display:flex;align-items:center;gap:3px">Our approach <i class="ti ti-arrow-right" style="font-size:11px"></i></span>
+      </a>
+      <a href="clients.html" class="card" style="padding:1.25rem;text-decoration:none;display:block">
+        <i class="ti ti-map" style="font-size:22px;color:var(--a-md);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);margin-bottom:.25rem">Want proof</div>
+        <div style="font-size:14px;font-weight:500;color:var(--text-1);margin-bottom:.35rem">Who else has done this?</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5;margin-bottom:.5rem">~40 cities and districts across Eastern OR and WA — find your peer group.</div>
+        <span style="font-size:12px;font-weight:500;color:var(--a-md);display:flex;align-items:center;gap:3px">Our clients <i class="ti ti-arrow-right" style="font-size:11px"></i></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- DEPARTMENT VALUE -->
+<div class="section">
+  <div class="container">
+    <p class="section-eyebrow">Organizational value</p>
+    <h2 class="section-title">GIS isn't just a public works tool.</h2>
+    <p class="section-sub">When a city invests in AP GIS, every department benefits. <strong>The same system that helps a public works director find a buried valve also helps the city administrator answer a council question, the planner process a land use notification, and the fire department know where every hydrant is.</strong></p>
+    <div class="grid-3" style="gap:.75rem;margin-bottom:1rem">
+      <div class="card" style="padding:.9rem 1rem">
+        <i class="ti ti-backhoe" style="font-size:18px;color:var(--w-md);margin-bottom:.4rem;display:block"></i>
+        <div style="font-size:13px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">Public Works</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Find assets instantly. Log inspections from the field. Never start from scratch after a staff change.</div>
+      </div>
+      <div class="card" style="padding:.9rem 1rem">
+        <i class="ti ti-firetruck" style="font-size:18px;color:#993C1D;margin-bottom:.4rem;display:block"></i>
+        <div style="font-size:13px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">Public Safety</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Hydrant locations verified. Flow test records accessible at dispatch. ISO documentation ready.</div>
+      </div>
+      <div class="card" style="padding:.9rem 1rem">
+        <i class="ti ti-pencil-ruler" style="font-size:18px;color:var(--a-md);margin-bottom:.4rem;display:block"></i>
+        <div style="font-size:13px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">Planning</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Land use notifications in 2 minutes. Zoning and tax lots always current. Utility conflicts visible at a glance.</div>
+      </div>
+      <div class="card" style="padding:.9rem 1rem">
+        <i class="ti ti-building" style="font-size:18px;color:var(--d-md);margin-bottom:.4rem;display:block"></i>
+        <div style="font-size:13px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">Administration</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Compliance documentation ready. Grant applications stronger. Cross-department data in one place.</div>
+      </div>
+      <div class="card" style="padding:.9rem 1rem">
+        <i class="ti ti-speakerphone" style="font-size:18px;color:var(--navy);margin-bottom:.4rem;display:block"></i>
+        <div style="font-size:13px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">Elected Leadership</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Operations visible in real time. Budget decisions grounded in data. Constituent questions answered faster.</div>
+      </div>
+      <div class="card" style="padding:.9rem 1rem">
+        <i class="ti ti-world" style="font-size:18px;color:var(--g-md);margin-bottom:.4rem;display:block"></i>
+        <div style="font-size:13px;font-weight:500;color:var(--text-1);margin-bottom:.25rem">General Public</div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.5">Self-serve maps on your city website. Fewer calls to City Hall. Demonstrated government transparency.</div>
+      </div>
+    </div>
+    <a href="who-benefits.html" style="font-size:13px;font-weight:500;color:var(--w-md);display:inline-flex;align-items:center;gap:4px">See the full department breakdown <i class="ti ti-arrow-right" style="font-size:12px"></i></a>
+  </div>
+</div>
+
+<!-- BUILDING BLOCK TEASER -->
+<div class="section--sm section--slate">
+  <div class="container">
+    <p class="section-eyebrow">How it's structured</p>
+    <h2 class="section-title">Foundation first. Everything else builds on top.</h2>
+    <p style="font-size:14px;line-height:1.7;color:var(--text-2);margin-bottom:1.1rem;max-width:580px">AP's GIS services are structured in layers — a foundation, a data integration tier, and a full menu of capabilities you add in any order. <strong style="color:var(--text-1)">Start with what you need and grow from there.</strong></p>
+    <div style="border:.5px solid var(--bd-1);border-radius:var(--r-lg);overflow:hidden">
+      <div style="padding:1.1rem 1.25rem;background:var(--bd-3)">
+        <!-- Mini diagram -->
+        <div style="font-size:9px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--text-3);margin-bottom:.4rem">Bolt-on capabilities — add in any order</div>
+        <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:3px">
+          <div style="flex:1;min-width:70px;background:var(--w-bg);color:var(--w-dk);border-radius:6px 6px 2px 2px;padding:6px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--w-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--w-bd)"></div></div>Valve exercising</div>
+          <div style="flex:1;min-width:70px;background:var(--w-bg);color:var(--w-dk);border-radius:6px 6px 2px 2px;padding:6px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--w-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--w-bd)"></div></div>Hydrant testing</div>
+          <div style="flex:1;min-width:70px;background:var(--g-bg);color:var(--g-dk);border-radius:6px 6px 2px 2px;padding:6px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--g-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--g-bd)"></div></div>Line flushing</div>
+          <div style="flex:1;min-width:70px;background:var(--a-bg);color:var(--a-dk);border-radius:6px 6px 2px 2px;padding:6px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--a-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--a-bd)"></div></div>Taxlot notify</div>
+          <div style="flex:1;min-width:70px;background:var(--a-bg);color:var(--a-dk);border-radius:6px 6px 2px 2px;padding:6px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--a-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--a-bd)"></div></div>Public maps</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;margin:4px 0"><div style="flex:1;height:.5px;background:var(--bd-1)"></div><div style="font-size:8px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--text-3);white-space:nowrap">Third-party data</div><div style="flex:1;height:.5px;background:var(--bd-1)"></div></div>
+        <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:3px">
+          <div style="flex:1;min-width:55px;background:var(--d-bg);color:var(--d-dk);border-radius:6px 6px 2px 2px;padding:5px 4px;text-align:center;font-size:9px;font-weight:500"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div></div>Tax lots</div>
+          <div style="flex:1;min-width:55px;background:var(--d-bg);color:var(--d-dk);border-radius:6px 6px 2px 2px;padding:5px 4px;text-align:center;font-size:9px;font-weight:500"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div></div>Zoning</div>
+          <div style="flex:1;min-width:55px;background:var(--d-bg);color:var(--d-dk);border-radius:6px 6px 2px 2px;padding:5px 4px;text-align:center;font-size:9px;font-weight:500"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div></div>FEMA data</div>
+          <div style="flex:1;min-width:55px;background:var(--d-bg);color:var(--d-dk);border-radius:6px 6px 2px 2px;padding:5px 4px;text-align:center;font-size:9px;font-weight:500"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div><div style="height:4px;width:7px;border-radius:2px 2px 1px 1px;background:var(--d-bd)"></div></div>City limits</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;margin:4px 0"><div style="flex:1;height:.5px;background:var(--bd-1)"></div><div style="font-size:8px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--text-3);white-space:nowrap">Foundation — required first</div><div style="flex:1;height:.5px;background:var(--bd-1)"></div></div>
+        <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:3px">
+          <div style="flex:1;min-width:80px;background:var(--fn-bg);color:var(--fn-dk);border-radius:6px 6px 2px 2px;padding:7px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div></div>ArcGIS Online setup</div>
+          <div style="flex:1;min-width:80px;background:var(--fn-bg);color:var(--fn-dk);border-radius:6px 6px 2px 2px;padding:7px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div></div>Database templates</div>
+          <div style="flex:1;min-width:80px;background:var(--fn-bg);color:var(--fn-dk);border-radius:6px 6px 2px 2px;padding:7px 4px;text-align:center;font-size:9px;font-weight:500;line-height:1.3"><div style="display:flex;gap:3px;justify-content:center;margin-bottom:3px"><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div><div style="height:5px;width:9px;border-radius:2px 2px 1px 1px;background:var(--fn-bd)"></div></div>Asset inventory</div>
+        </div>
+        <div style="border-radius:2px 2px var(--r-md) var(--r-md);padding:.5rem;background:var(--navy);text-align:center;font-size:8px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.5)">AP annual management agreement — the base everything runs on</div>
+      </div>
+      <div style="padding:.65rem 1.25rem;border-top:.5px solid var(--bd-1);display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap">
+        <span style="font-size:13px;color:var(--text-2)">Start with one utility. Add capabilities as your needs grow.</span>
+        <a href="services.html" style="font-size:13px;font-weight:500;color:var(--w-md);display:inline-flex;align-items:center;gap:3px">Explore all services <i class="ti ti-arrow-right" style="font-size:11px"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RUSTY CTA -->
+<div class="section">
+  <div class="container">
+    <div class="rusty-card">
+      <div class="rc-top">
+        <div class="rc-avatar">RM</div>
+        <div>
+          <div class="rc-name">Rusty Merritt — GIS Director</div>
+          <div class="rc-role">Anderson Perry &amp; Associates, Inc.</div>
+          <div class="rc-creds">29 years GIS experience &middot; ESRI Business Partner &middot; ~40 municipal clients</div>
+        </div>
+      </div>
+      <div class="rc-bottom">
+        <div class="rc-tagline"><strong>The first step is a 30-minute call.</strong> No preparation required, no technical background assumed. Just tell Rusty what you're managing and what's not working — he'll take it from there.</div>
+        <div class="rc-actions">
+          <a href="mailto:rmerrit@andersonperry.com" class="btn btn--primary"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a>
+          <a href="clients.html" class="btn btn--ghost"><i class="ti ti-map"></i> See our clients</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Anderson Perry &amp; Associates, Inc.</div>
+      <div class="footer-brand-sub">Civil engineering for Eastern Oregon and Washington municipalities since 1975. GIS services program established 2016.</div>
+      <div class="footer-contact">
+        <a href="mailto:rmerrit@andersonperry.com"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a>
+        <a href="https://www.andersonperry.com" target="_blank" rel="noopener"><i class="ti ti-world"></i> andersonperry.com</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">GIS Services</div>
+      <ul class="footer-links">
+        <li><a href="why-ap.html">Why AP for GIS</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="who-benefits.html">Who Benefits</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="clients.html">Our Clients</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="get-started.html">Get Started</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">AP Offices</div>
+      <ul class="footer-links">
+        <li><a href="#">La Grande, OR (HQ)</a></li>
+        <li><a href="#">Pendleton, OR</a></li>
+        <li><a href="#">Baker City, OR</a></li>
+        <li><a href="#">Walla Walla, WA</a></li>
+        <li><a href="#">Kennewick, WA</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">&copy; 2025 Anderson Perry &amp; Associates, Inc. All rights reserved.</span>
+    <span class="footer-copy">ESRI Authorized Business Partner</span>
+  </div>
+</footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
