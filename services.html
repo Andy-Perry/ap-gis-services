@@ -3,73 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Services — AP GIS Services</title>
-<meta name="description" content="The full AP GIS service menu — foundation setup, data integration, and 10 bolt-on capabilities for water, wastewater, stormwater, and city administration.">
+<title>Services — AP GIS Services — AP GIS Services</title>
+<meta name="description" content="The full AP GIS service menu and department benefit guide — foundation, data integration, and bolt-on capabilities for water, wastewater, stormwater, and city administration.">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
-<style>
-.services-diagram { margin-bottom: 1.5rem; }
-.svc-tier-head { font-size: 10px; font-weight: 500; letter-spacing:.08em; text-transform:uppercase; color:var(--text-3); margin-bottom:.5rem; display:flex; align-items:center; gap:6px; }
-.svc-tier-head i { font-size:13px; }
-.svc-row { display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:.35rem; }
-.svc-block {
-  flex: 1; min-width: 130px;
-  border-radius: var(--r-sm) var(--r-sm) 2px 2px;
-  padding: .65rem .6rem .7rem;
-  cursor: pointer;
-  transition: transform .12s, box-shadow .12s, opacity .12s;
-  border: .5px solid transparent;
-  user-select: none;
-}
-.svc-block:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.1); }
-.svc-block.svc-selected { transform: translateY(-3px); border-width: 2px; box-shadow: 0 6px 16px rgba(0,0,0,.12); }
-.svc-block.svc-dimmed { opacity: .35; }
-.svc-studs { display:flex; gap:3px; justify-content:center; margin-bottom:.4rem; }
-.svc-stud { height:5px; width:8px; border-radius:2px 2px 1px 1px; }
-.svc-block-label { font-size:10.5px; font-weight:500; text-align:center; line-height:1.3; }
-.svc-divider { display:flex; align-items:center; gap:8px; margin:.4rem 0 .5rem; }
-.svc-divider-line { flex:1; height:.5px; background:var(--bd-1); }
-.svc-divider-text { font-size:9px; font-weight:500; letter-spacing:.07em; text-transform:uppercase; color:var(--text-3); white-space:nowrap; }
-.svc-base { border-radius:2px 2px var(--r-md) var(--r-md); padding:.5rem 1rem; background:var(--navy); text-align:center; font-size:9px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; color:rgba(255,255,255,.5); margin-top:.35rem; }
-.svc-detail { border:.5px solid var(--bd-1); border-radius:var(--r-lg); overflow:hidden; margin-top:1.25rem; display:none; }
-.svc-detail.svc-detail-visible { display:block; }
-.svc-detail-placeholder { padding:2rem; text-align:center; color:var(--text-3); font-size:13px; }
-.svc-detail-placeholder i { font-size:24px; display:block; margin-bottom:.5rem; }
-/* Legend */
-.svc-legend { display:flex; gap:.75rem; flex-wrap:wrap; margin-bottom:1rem; }
-.leg-item { display:flex; align-items:center; gap:5px; font-size:11px; color:var(--text-2); }
-.leg-sq { width:10px; height:10px; border-radius:2px; flex-shrink:0; }
-</style>
 </head>
 <body>
 <div class="site-wrap">
-
 <nav class="site-nav" aria-label="Main navigation">
   <div class="nav-inner">
     <a href="index.html" class="nav-brand" aria-label="AP GIS Services home">
       <div class="nav-brand-logo">AP</div>
-      <div>
-        <span class="nav-brand-firm">Anderson Perry &amp; Associates</span>
-        <span class="nav-brand-dept">GIS Services</span>
-      </div>
+      <div><span class="nav-brand-firm">Anderson Perry &amp; Associates</span><span class="nav-brand-dept">GIS Services</span></div>
     </a>
-    <ul class="nav-links" role="list">
-      <li><a href="why-ap.html">Why AP</a></li>
-      <li><a href="approach.html">Our Approach</a></li>
-      <li><a href="who-benefits.html">Who Benefits</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="clients.html">Our Clients</a></li>
-      <li><a href="resources.html">Resources</a></li>
-      <li><a href="get-started.html" class="nav-cta">Get Started</a></li>
-    </ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu"><i class="ti ti-menu-2"></i></button>
+    <ul class="nav-links" role="list"><li><a href="why-ap.html">Why AP</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="services.html" class="active">Services</a></li><li><a href="cut-sheets.html">Cut Sheets</a></li><li><a href="faq.html">FAQ</a></li><li><a href="get-started.html" class="nav-cta">Get Started</a></li></ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
   </div>
-  <div class="mobile-nav" id="mobile-nav">
-    <a href="why-ap.html">Why AP for GIS</a><a href="approach.html">Our Approach</a><a href="who-benefits.html">Who Benefits</a><a href="services.html">Our Services</a><a href="clients.html">Our Clients</a><a href="resources.html">Resources</a><a href="get-started.html">Get Started</a>
-  </div>
+  <div class="mobile-nav" id="mobile-nav" role="navigation">
+    <a href="why-ap.html">Why AP</a>
+    <a href="approach.html">Our Approach</a>
+    <a href="services.html" class="active">Services</a>
+    <a href="cut-sheets.html">Cut Sheets</a>
+    <a href="faq.html">FAQ</a>
+    <a href="get-started.html">Get Started</a>
+    </div>
 </nav>
-
 <main class="page-body">
+
+<div class="page-subnav" id="page-subnav">
+  <div class="page-subnav-inner">
+    <a href="#service-diagram" class="psn-link"><i class="ti ti-layout-grid"></i>Service Diagram</a>
+    <a href="#who-benefits" class="psn-link"><i class="ti ti-building"></i>Who Benefits</a>
+    <a href="#pricing" class="psn-link"><i class="ti ti-coin"></i>Pricing</a>
+  </div>
+</div>
+
 
 <div class="page-hero">
   <div class="container">
@@ -98,7 +66,7 @@
     </div>
 
     <!-- The interactive diagram -->
-    <div class="services-diagram" id="services-diagram">
+    <div class="services-diagram" id="service-diagram">
 
       <!-- Bolt-ons -->
       <div class="svc-tier-head"><i class="ti ti-puzzle"></i>Bolt-on capabilities — add in any order, after the foundation is complete</div>
@@ -203,7 +171,336 @@
   </div>
 </div>
 
+
+<span id="who-benefits"></span>
+<!-- WHO BENEFITS SECTION DIVIDER -->
+<div class="section section--navy" style="padding:2rem 0">
+  <div class="container">
+    <p class="section-eyebrow" style="color:rgba(255,255,255,.55)">Organizational value</p>
+    <h2 class="section-title section-title--white">GIS isn't just a public works tool.</h2>
+    <p style="font-size:15px;line-height:1.7;color:rgba(255,255,255,.7);max-width:580px">When a city invests in AP GIS, every department benefits from the same underlying system. Select your department below to see what changes.</p>
+  </div>
+</div>
+
+<!-- DEPT TABS -->
+<div class="section">
+  <div class="container">
+    <div class="page-section">
+  <div class="container">
+    <div class="section-hd">
+      <p class="section-eyebrow">By department</p>
+      <h2 class="section-title">Select your department to see what changes</h2>
+    </div>
+
+    <!-- Tab bar -->
+    <div class="dept-tabs" role="tablist" aria-label="Department benefits">
+      <button class="dept-tab dt-active" onclick="switchDept(0)" role="tab" aria-selected="true" style="--dt-color:var(--w-md);--dt-bg:var(--w-bg)">
+        <i class="ti ti-backhoe"></i><span>Public Works</span>
+      </button>
+      <button class="dept-tab" onclick="switchDept(1)" role="tab" aria-selected="false" style="--dt-color:#993C1D;--dt-bg:#FDECEA">
+        <i class="ti ti-firetruck"></i><span>Public Safety</span>
+      </button>
+      <button class="dept-tab" onclick="switchDept(2)" role="tab" aria-selected="false" style="--dt-color:var(--a-md);--dt-bg:var(--a-bg)">
+        <i class="ti ti-pencil-ruler"></i><span>Planning</span>
+      </button>
+      <button class="dept-tab" onclick="switchDept(3)" role="tab" aria-selected="false" style="--dt-color:var(--d-md);--dt-bg:var(--d-bg)">
+        <i class="ti ti-building"></i><span>Administration</span>
+      </button>
+      <button class="dept-tab" onclick="switchDept(4)" role="tab" aria-selected="false" style="--dt-color:var(--navy);--dt-bg:var(--navy-light)">
+        <i class="ti ti-speakerphone"></i><span>Elected Leadership</span>
+      </button>
+      <button class="dept-tab" onclick="switchDept(5)" role="tab" aria-selected="false" style="--dt-color:var(--g-md);--dt-bg:var(--g-bg)">
+        <i class="ti ti-world"></i><span>General Public</span>
+      </button>
+    </div>
+
+    <!-- Panels -->
+    <div class="dept-panels">
+
+      <!-- PUBLIC WORKS -->
+      <div class="dept-panel dp-active" role="tabpanel">
+        <div class="dp-header" style="background:var(--w-bg);border-color:var(--w-bd)">
+          <div class="dp-header-icon" style="color:var(--w-md)"><i class="ti ti-backhoe"></i></div>
+          <div>
+            <div class="dp-dept-name" style="color:var(--w-md)">Public Works</div>
+            <div class="dp-headline">Every asset, every crew member, every inspection — in one system.</div>
+            <p class="dp-sub">Public works departments get the most direct operational benefit from AP GIS. Crews stop guessing where assets are buried. Inspections are logged from the field. Maintenance records accumulate automatically — and they stay with the system when experienced staff retire.</p>
+          </div>
+        </div>
+        <div class="dp-benefits">
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--w-md)"><i class="ti ti-map-pin"></i></div>
+            <div class="dp-bc-title">Find buried assets in seconds</div>
+            <div class="dp-bc-body">Every valve, hydrant, manhole, and service connection is GPS-located to 1–4 cm accuracy. Field crews navigate directly to assets from a phone — no more digging in the wrong spot.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--w-md)"><i class="ti ti-clipboard-list"></i></div>
+            <div class="dp-bc-title">Log inspections from the field</div>
+            <div class="dp-bc-body">Valve exercises, hydrant flushes, pipe inspections — all logged by tapping the asset on a map and filling out a pre-built form. No clipboards, no transcription, no data entry back at the office.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--w-md)"><i class="ti ti-users"></i></div>
+            <div class="dp-bc-title">Survive staff turnover</div>
+            <div class="dp-bc-body">When an experienced operator retires, their knowledge doesn't walk out the door. Asset attributes, inspection history, and system notes live in the database — accessible to the next hire on day one.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--w-md)"><i class="ti ti-trending-up"></i></div>
+            <div class="dp-bc-title">Document maintenance programs</div>
+            <div class="dp-bc-body">Annual programs (valve exercising, hydrant flushing, pipe cleaning) generate a complete audit trail. Council can see progress. DEQ can see compliance. No more end-of-year scramble to compile paper records.</div>
+          </div>
+        </div>
+        <div class="dp-savings">
+          <div class="dp-savings-label">Common time savings</div>
+          <div class="dp-savings-item"><strong>Asset location:</strong> Hours of searching → under 30 seconds on a phone</div>
+          <div class="dp-savings-item"><strong>Inspection records:</strong> Paper logs → automatic database entry as the job is done</div>
+          <div class="dp-savings-item"><strong>New hire ramp-up:</strong> Months of tribal knowledge transfer → a guided system walkthrough with AP</div>
+        </div>
+      </div>
+
+      <!-- PUBLIC SAFETY -->
+      <div class="dept-panel" role="tabpanel">
+        <div class="dp-header" style="background:#FDECEA;border-color:#F4B5A9">
+          <div class="dp-header-icon" style="color:#993C1D"><i class="ti ti-firetruck"></i></div>
+          <div>
+            <div class="dp-dept-name" style="color:#993C1D">Public Safety</div>
+            <div class="dp-headline">Know where every hydrant is and what it can deliver — before the call comes in.</div>
+            <p class="dp-sub">Fire departments and dispatch centers benefit from the same asset data public works crews collect — but for pre-incident planning and ISO documentation. When a hydrant's location, flow rate, and last test date are in the system, every response starts with better information.</p>
+          </div>
+        </div>
+        <div class="dp-benefits">
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:#993C1D"><i class="ti ti-map-pin"></i></div>
+            <div class="dp-bc-title">Verified hydrant locations</div>
+            <div class="dp-bc-body">Every hydrant GPS-located and attributed — size, type, flow zone, and last test date. Dispatch and responding crews see verified locations, not estimated positions from old maps.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:#993C1D"><i class="ti ti-droplet"></i></div>
+            <div class="dp-bc-title">Flow test records tied to each hydrant</div>
+            <div class="dp-bc-body">ISO-compliant flow test data (gpm, static/residual/flow psi, test date) attached to each hydrant record. Field crews can retrieve a hydrant's full test history from a phone before arriving on scene.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:#993C1D"><i class="ti ti-file-certificate"></i></div>
+            <div class="dp-bc-title">ISO documentation support</div>
+            <div class="dp-bc-body">Hydrant locations, flow records, and maintenance history are the core of ISO water supply documentation. AP's system makes this data accessible and reportable — supporting communities pursuing ISO rating improvements.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:#993C1D"><i class="ti ti-route"></i></div>
+            <div class="dp-bc-title">Pre-incident planning support</div>
+            <div class="dp-bc-body">The same map fire departments use to find hydrants also shows nearby structures, utility infrastructure, and access routes. A single system for both routine maintenance and pre-incident review.</div>
+          </div>
+        </div>
+        <div class="dp-savings">
+          <div class="dp-savings-label">Key value for public safety</div>
+          <div class="dp-savings-item"><strong>Hydrant flushing coordination:</strong> Fire dept and public works log flushes in the same system — program completion visible to both</div>
+          <div class="dp-savings-item"><strong>ISO preparation:</strong> Flow test data exportable in ISO format — no manual compilation</div>
+          <div class="dp-savings-item"><strong>New system data:</strong> Boardman, OR runs hydrant flushing in partnership with their contracted fire department — both see real-time progress</div>
+        </div>
+      </div>
+
+      <!-- PLANNING -->
+      <div class="dept-panel" role="tabpanel">
+        <div class="dp-header" style="background:var(--a-bg);border-color:var(--a-bd)">
+          <div class="dp-header-icon" style="color:var(--a-md)"><i class="ti ti-pencil-ruler"></i></div>
+          <div>
+            <div class="dp-dept-name" style="color:var(--a-md)">Planning</div>
+            <div class="dp-headline">Land use notifications in 2 minutes. Utility conflicts visible at a glance.</div>
+            <p class="dp-sub">Planning departments interact with GIS data constantly — for land use notifications, development review, zoning questions, and annexation decisions. AP's data integration tier makes parcel data, zoning, utility locations, and city limits always current and always accessible.</p>
+          </div>
+        </div>
+        <div class="dp-benefits">
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--a-md)"><i class="ti ti-mail"></i></div>
+            <div class="dp-bc-title">Taxlot notifications in under 2 minutes</div>
+            <div class="dp-bc-body">Draw the notification radius on the map — the app automatically selects all parcels within range and exports a formatted owner mailing list. A process that once took 2–4 hours per application takes under 2 minutes.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--a-md)"><i class="ti ti-layers-difference"></i></div>
+            <div class="dp-bc-title">Current zoning and parcel data</div>
+            <div class="dp-bc-body">County tax lots, zoning, and city limits updated quarterly by AP. Planning staff answer zoning and ownership questions without logging into external county or ODOT portals.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--a-md)"><i class="ti ti-vector-bezier-2"></i></div>
+            <div class="dp-bc-title">Utility conflict review</div>
+            <div class="dp-bc-body">See water, wastewater, and stormwater infrastructure relative to a development proposal — without requesting a separate map from public works. All utility data is on the same platform.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--a-md)"><i class="ti ti-home-plus"></i></div>
+            <div class="dp-bc-title">Annexation management</div>
+            <div class="dp-bc-body">City limit and UGB layers update when council approves an action. Dependent layers — utility service areas, notification zones, zoning — update at the same time. No manual patching.</div>
+          </div>
+        </div>
+        <div class="dp-savings">
+          <div class="dp-savings-label">La Grande, OR — documented example</div>
+          <div class="dp-savings-item"><strong>Before:</strong> Land use notifications took 2–4 hours per application to compile manually</div>
+          <div class="dp-savings-item"><strong>After:</strong> Under 2 minutes per application using the AP taxlot notification app</div>
+          <div class="dp-savings-item"><strong>Estimated recovery:</strong> ~120 planner hours per year for a city processing 20–30 annual notifications</div>
+        </div>
+      </div>
+
+      <!-- ADMINISTRATION -->
+      <div class="dept-panel" role="tabpanel">
+        <div class="dp-header" style="background:var(--d-bg);border-color:var(--d-bd)">
+          <div class="dp-header-icon" style="color:var(--d-md)"><i class="ti ti-building"></i></div>
+          <div>
+            <div class="dp-dept-name" style="color:var(--d-md)">Administration</div>
+            <div class="dp-headline">Stronger grants. Better compliance. One system across departments.</div>
+            <p class="dp-sub">City administrators and recorders benefit from GIS in ways that aren't always visible — documentation for grants, compliance reporting for DEQ and FEMA, and the ability to answer council questions without pulling staff away from operations.</p>
+          </div>
+        </div>
+        <div class="dp-benefits">
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--d-md)"><i class="ti ti-award"></i></div>
+            <div class="dp-bc-title">Stronger grant applications</div>
+            <div class="dp-bc-body">Grant reviewers increasingly expect GIS maps of proposed project areas, asset condition data, and documented need. AP GIS gives you that documentation — built as a byproduct of normal operations, not assembled from scratch per grant.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--d-md)"><i class="ti ti-file-check"></i></div>
+            <div class="dp-bc-title">DEQ and regulatory compliance</div>
+            <div class="dp-bc-body">Flushing records, inspection logs, and maintenance histories stored in GIS are formatted for regulatory reporting. MS4 stormwater permits, NPDES requirements, and asset condition documentation are all supported.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--d-md)"><i class="ti ti-chart-dots-3"></i></div>
+            <div class="dp-bc-title">Cross-department visibility</div>
+            <div class="dp-bc-body">One platform across public works, planning, and public safety means administration has a single place to look for operational data. Budget questions, infrastructure questions, and planning questions draw on the same system.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--d-md)"><i class="ti ti-shield"></i></div>
+            <div class="dp-bc-title">Risk and liability management</div>
+            <div class="dp-bc-body">Documented, time-stamped inspection records reduce liability exposure for deferred maintenance. Knowing the age, material, and condition of every asset supports defensible capital improvement planning.</div>
+          </div>
+        </div>
+        <div class="dp-savings">
+          <div class="dp-savings-label">Administrative value points</div>
+          <div class="dp-savings-item"><strong>Grant documentation:</strong> GIS maps and asset condition data included in applications — not assembled separately per grant</div>
+          <div class="dp-savings-item"><strong>DEQ reporting:</strong> Annual flushing and inspection summaries generated from the database in minutes</div>
+          <div class="dp-savings-item"><strong>Council Q&amp;A:</strong> Operational dashboards answer common council questions before they're asked</div>
+        </div>
+      </div>
+
+      <!-- ELECTED LEADERSHIP -->
+      <div class="dept-panel" role="tabpanel">
+        <div class="dp-header" style="background:var(--navy-light);border-color:var(--navy-bd)">
+          <div class="dp-header-icon" style="color:var(--navy)"><i class="ti ti-speakerphone"></i></div>
+          <div>
+            <div class="dp-dept-name" style="color:var(--navy)">Elected Leadership</div>
+            <div class="dp-headline">See what you're investing in — in real time, without a staff report.</div>
+            <p class="dp-sub">Mayors, city councilors, and commissioners asked to approve infrastructure budgets benefit from visible operational data. AP GIS dashboards make it possible to see maintenance program progress, asset condition distribution, and system coverage without waiting for staff to compile a report.</p>
+          </div>
+        </div>
+        <div class="dp-benefits">
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--navy)"><i class="ti ti-chart-bar"></i></div>
+            <div class="dp-bc-title">Operational dashboards</div>
+            <div class="dp-bc-body">Live dashboards show valve exercise completion, hydrant flushing progress, and other maintenance programs — updated automatically as field crews log work. Council sees real numbers, not estimates.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--navy)"><i class="ti ti-map"></i></div>
+            <div class="dp-bc-title">Visual capital planning support</div>
+            <div class="dp-bc-body">Condition-mapped infrastructure shows which assets are aging fastest and where replacement dollars should go first. Council can see the CIP rationale on a map — not just in a spreadsheet.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--navy)"><i class="ti ti-users"></i></div>
+            <div class="dp-bc-title">Constituent accountability</div>
+            <div class="dp-bc-body">Public-facing maps on your city website give residents answers to basic questions without calling City Hall. Elected officials can point to a live, professional map as evidence of active infrastructure management.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--navy)"><i class="ti ti-trending-up"></i></div>
+            <div class="dp-bc-title">Year-over-year progress</div>
+            <div class="dp-bc-body">As data accumulates, the system tells a longer story — years of maintenance history, growing asset coverage, expanding capabilities. GIS investment builds on itself in ways that are easy to demonstrate to the public.</div>
+          </div>
+        </div>
+        <div class="dp-savings">
+          <div class="dp-savings-label">For council presentations</div>
+          <div class="dp-savings-item"><strong>No preparation required:</strong> Dashboards are live — bring a laptop or tablet to the meeting</div>
+          <div class="dp-savings-item"><strong>Common questions answered automatically:</strong> How many valves did we exercise? What's our hydrant flushing completion? How many assets were added this year?</div>
+          <div class="dp-savings-item"><strong>Public transparency:</strong> Share a link — residents see the same maps without needing city account access</div>
+        </div>
+      </div>
+
+      <!-- GENERAL PUBLIC -->
+      <div class="dept-panel" role="tabpanel">
+        <div class="dp-header" style="background:var(--g-bg);border-color:var(--g-bd)">
+          <div class="dp-header-icon" style="color:var(--g-md)"><i class="ti ti-world"></i></div>
+          <div>
+            <div class="dp-dept-name" style="color:var(--g-md)">General Public</div>
+            <div class="dp-headline">Residents find answers on your website. Fewer calls to City Hall.</div>
+            <p class="dp-sub">When cities deploy public-facing maps through AP GIS, residents can answer basic questions about zoning, city limits, utility service areas, and active city projects — without calling. That's better service at no additional staff cost.</p>
+          </div>
+        </div>
+        <div class="dp-benefits">
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--g-md)"><i class="ti ti-map-2"></i></div>
+            <div class="dp-bc-title">Self-service property information</div>
+            <div class="dp-bc-body">Residents can click their property on the city website and see zoning, city limit status, utility service area, and nearby infrastructure — without creating an account or calling the planning department.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--g-md)"><i class="ti ti-phone-off"></i></div>
+            <div class="dp-bc-title">Fewer routine phone calls</div>
+            <div class="dp-bc-body">"What's the zoning on my property?" "Am I in the city limits?" "Where does water service end?" These questions are answered on the public map — reducing the call volume staff handles every day.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--g-md)"><i class="ti ti-device-mobile"></i></div>
+            <div class="dp-bc-title">Works on any device</div>
+            <div class="dp-bc-body">Public maps are embedded on your city website as responsive widgets — no app download, no login, no technical knowledge required. Works on phones, tablets, and desktops.</div>
+          </div>
+          <div class="dp-benefit-card">
+            <div class="dp-bc-icon" style="color:var(--g-md)"><i class="ti ti-eye"></i></div>
+            <div class="dp-bc-title">Demonstrates government transparency</div>
+            <div class="dp-bc-body">A professional, current public map signals active infrastructure management. Residents see that their city knows what it owns — and is maintaining it. That builds public confidence in local government.</div>
+          </div>
+        </div>
+        <div class="dp-savings">
+          <div class="dp-savings-label">Cities with public maps</div>
+          <div class="dp-savings-item"><strong>Boardman, OR:</strong> Public map embedded on city website — includes hydrant locations, city limits, and utility service areas</div>
+          <div class="dp-savings-item"><strong>La Grande, OR:</strong> Advanced public hub with zoning, tax lots, city limits, and stormwater infrastructure</div>
+          <div class="dp-savings-item"><strong>No login required:</strong> Residents access current data directly — no city account, no password, no app</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Prev / Next nav -->
+    <div class="dept-nav">
+      <button class="dn-prev" onclick="stepDept(-1)" aria-label="Previous department"><i class="ti ti-chevron-left"></i></button>
+      <div class="dn-dots">
+        <div class="dn-dot dn-active" onclick="switchDept(0)" aria-label="Public Works"></div>
+        <div class="dn-dot" onclick="switchDept(1)" aria-label="Public Safety"></div>
+        <div class="dn-dot" onclick="switchDept(2)" aria-label="Planning"></div>
+        <div class="dn-dot" onclick="switchDept(3)" aria-label="Administration"></div>
+        <div class="dn-dot" onclick="switchDept(4)" aria-label="Elected Leadership"></div>
+        <div class="dn-dot" onclick="switchDept(5)" aria-label="General Public"></div>
+      </div>
+      <button class="dn-next" onclick="stepDept(1)" aria-label="Next department"><i class="ti ti-chevron-right"></i></button>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container" style="max-width:840px">
+    <div class="rusty-card">
+      <div class="rc-top">
+        <div class="rc-avatar">RM</div>
+        <div>
+          <div class="rc-name">Rusty Merritt — GIS Director</div>
+          <div class="rc-role">Anderson Perry &amp; Associates, Inc.</div>
+          <div class="rc-creds">29 years GIS experience &middot; ESRI Business Partner &middot; ~40 municipal clients</div>
+        </div>
+      </div>
+      <div class="rc-bottom">
+        <div class="rc-tagline"><strong>Curious which department would see the fastest ROI in your city?</strong> Rusty can walk through the typical sequence and help you identify the highest-impact starting point for your specific situation.</div>
+        <div class="rc-actions">
+          <a href="mailto:rmerrit@andersonperry.com" class="btn btn--primary"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a>
+          <a href="cut-sheets.html" class="btn btn--ghost"><i class="ti ti-file-text"></i> Browse cut sheets</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- Pricing anchor -->
+<span id="pricing" style="display:block;position:relative;top:-80px"></span>
 <div class="section section--slate">
   <div class="container" style="max-width:840px">
     <p class="section-eyebrow">Pricing</p>
@@ -255,36 +552,10 @@
   </div>
 </div>
 
+
 </main>
-
-<footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand-name">Anderson Perry &amp; Associates, Inc.</div><div class="footer-brand-sub">Civil engineering for Eastern Oregon and Washington municipalities since 1975. GIS services program established 2016.</div><div class="footer-contact"><a href="mailto:rmerrit@andersonperry.com"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a><a href="https://www.andersonperry.com" target="_blank" rel="noopener"><i class="ti ti-world"></i> andersonperry.com</a></div></div><div><div class="footer-col-title">GIS Services</div><ul class="footer-links"><li><a href="why-ap.html">Why AP for GIS</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="who-benefits.html">Who Benefits</a></li><li><a href="services.html">Our Services</a></li><li><a href="clients.html">Our Clients</a></li><li><a href="resources.html">Resources</a></li><li><a href="get-started.html">Get Started</a></li></ul></div><div><div class="footer-col-title">AP Offices</div><ul class="footer-links"><li><a href="#">La Grande, OR (HQ)</a></li><li><a href="#">Pendleton, OR</a></li><li><a href="#">Baker City, OR</a></li><li><a href="#">Walla Walla, WA</a></li><li><a href="#">Kennewick, WA</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">&copy; 2025 Anderson Perry &amp; Associates, Inc. All rights reserved.</span><span class="footer-copy">ESRI Authorized Business Partner</span></div></footer>
-
+<footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand-name">Anderson Perry &amp; Associates, Inc.</div><div class="footer-brand-sub">Civil engineering for Eastern Oregon and Washington municipalities since 1975. GIS services program established 2016.</div><div class="footer-contact"><a href="mailto:rmerrit@andersonperry.com"><i class="ti ti-mail"></i> rmerrit@andersonperry.com</a><a href="https://www.andersonperry.com" target="_blank" rel="noopener"><i class="ti ti-world"></i> andersonperry.com</a></div></div><div><div class="footer-col-title">GIS Services</div><ul class="footer-links"><li><a href="why-ap.html">Why AP</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="services.html">Services</a></li><li><a href="cut-sheets.html">Cut Sheets</a></li><li><a href="faq.html">FAQ</a></li><li><a href="get-started.html">Get Started</a></li></ul></div><div><div class="footer-col-title">AP Offices</div><ul class="footer-links"><li><a href="#">La Grande, OR (HQ)</a></li><li><a href="#">Pendleton, OR</a></li><li><a href="#">Baker City, OR</a></li><li><a href="#">Walla Walla, WA</a></li><li><a href="#">Kennewick, WA</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">&copy; 2025 Anderson Perry &amp; Associates, Inc. All rights reserved.</span><span class="footer-copy">ESRI Authorized Business Partner</span></div></footer>
 </div>
 <script src="js/main.js"></script>
-<script>
-// Services page diagram — uses blockData and renderBlockDetail from main.js
-var svcCurrent = null;
-
-function svcSelect(id) {
-  // Reset all blocks
-  document.querySelectorAll('.svc-block').forEach(function(b) {
-    b.classList.remove('svc-selected','svc-dimmed');
-  });
-  var detail = document.getElementById('block-detail');
-  if (svcCurrent === id) {
-    svcCurrent = null;
-    detail.classList.remove('bd-visible');
-    detail.innerHTML = '<div class="svc-detail-placeholder"><i class="ti ti-hand-click"></i>Select any service block above to see full details</div>';
-    return;
-  }
-  // Dim all, highlight selected
-  document.querySelectorAll('.svc-block').forEach(function(b) { b.classList.add('svc-dimmed'); });
-  var sel = document.getElementById('sblk-' + id);
-  if (sel) { sel.classList.remove('svc-dimmed'); sel.classList.add('svc-selected'); }
-  svcCurrent = id;
-  renderBlockDetail(id);  // writes to block-detail and adds bd-visible
-  setTimeout(function(){ detail.scrollIntoView({behavior:'smooth',block:'nearest'}); }, 60);
-}
-</script>
 </body>
 </html>

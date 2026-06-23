@@ -11,22 +11,23 @@
 
 /* ── Brand tokens ── */
 :root {
-  --navy:       #1C3A5E;
-  --navy-mid:   #2B5080;
-  --navy-light: #E8EEF5;
-  --amber:      #D4820A;
-  --amber-bg:   #FAEEDA;
+  /* AP Brand Colors — matches website palette */
+  --navy:       #2B6BB4;   /* AP Blue  */
+  --navy-mid:   #37577D;   /* Indigo   */
+  --navy-light: #EEF4FB;   /* Sky Blue tint */
+  --amber:      #9EB63B;   /* AP Green — GIS accent */
+  --amber-bg:   #F3F6E3;   /* AP Green tint */
 
   /* Utility colors */
-  --w-bg:#EEF4FF; --w-bd:#B5D4F4; --w-dk:#0C447C; --w-md:#185FA5;
+  --w-bg:#EEF4FB; --w-bd:#7CABDB; --w-dk:#1C4A7A; --w-md:#2B6BB4;
   --g-bg:#E6F5EE; --g-bd:#9FE1CB; --g-dk:#085041; --g-md:#0F6E56;
   --a-bg:#FEF3E2; --a-bd:#FAC775; --a-dk:#633806; --a-md:#854F0B;
   --d-bg:#EEEDFE; --d-bd:#AFA9EC; --d-dk:#26215C; --d-md:#534AB7;
-  --fn-bg:#E2E7EE; --fn-bd:#8AAABF; --fn-dk:#1C3A5E;
+  --fn-bg:#E8EEF7; --fn-bd:#7CABDB; --fn-dk:#2B6BB4;
 
   --slate:  #F0EDE8;
-  --text-1: #111827;
-  --text-2: #4B5563;
+  --text-1: #444445;   /* AP Gray */
+  --text-2: #5C6068;
   --text-3: #9CA3AF;
   --bd-1:   #E5E7EB;
   --bd-2:   #D1D5DB;

@@ -415,7 +415,10 @@ function renderBlockDetail(id) {
 
   panel.innerHTML =
     '<div class="bdp-header">' +
-    '  <div class="bdp-category" style="color:' + d.catColor + '">' + d.category + '</div>' +
+    '  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem">' +
+    '    <div class="bdp-category" style="color:' + d.catColor + '">' + d.category + '</div>' +
+    (d.cutsheet ? '    <a href="cut-sheets/' + d.cutsheet + '" target="_blank" class="btn btn--sm" style="background:var(--amber);color:#fff;font-weight:600;flex-shrink:0"><i class="ti ti-file-text"></i> Cut sheet</a>' : '') +
+    '  </div>' +
     '  <div class="bdp-title">' + d.title + '</div>' +
     '  <div class="bdp-oneliner">' + d.oneliner + '</div>' +
     '  <div class="bdp-tags">' + deptTagsHtml + '</div>' +
@@ -430,10 +433,7 @@ function renderBlockDetail(id) {
     '</div>' +
     '<div class="bdp-footer">' +
     '  <span class="text-sm text-muted">' + d.cta + '</span>' +
-    '  <div style="display:flex;gap:.4rem;flex-wrap:wrap">' +
-    (d.cutsheet ? '  <a href="cut-sheets/' + d.cutsheet + '" target="_blank" class="btn btn--outline btn--sm"><i class="ti ti-external-link"></i> Cut sheet</a>' : '') +
     '  <a href="get-started.html" class="btn btn--primary btn--sm">Talk to Rusty</a>' +
-    '  </div>' +
     '</div>';
 
   panel.classList.add('bd-visible');
@@ -662,3 +662,103 @@ document.addEventListener('DOMContentLoaded', function () {
   if (typeof switchDept === 'function')  { try { switchDept(0); } catch(e){} }
   window._deptIdx = 0;
 });
+
+// ── Sticky sub-nav scroll-spy ─────────────────────────────────
+(function() {
+  var subnav = document.getElementById('page-subnav');
+  if (!subnav) return;
+
+  var links = subnav.querySelectorAll('.psn-link');
+  if (!links.length) return;
+
+  // Build list of {id, el, link}
+  var sections = [];
+  links.forEach(function(link) {
+    var href = link.getAttribute('href');
+    if (!href || href[0] !== '#') return;
+    var id = href.slice(1);
+    // Support both direct id on element and nearby anchor spans
+    var el = document.getElementById(id);
+    if (el) sections.push({ id: id, el: el, link: link });
+  });
+
+  var navH = 56 + 40; // main nav + sub-nav combined height
+
+  function onScroll() {
+    var scrollY = window.scrollY || window.pageYOffset;
+    var active = null;
+
+    sections.forEach(function(s) {
+      var top = s.el.getBoundingClientRect().top + scrollY - navH - 8;
+      if (scrollY >= top) active = s;
+    });
+
+    links.forEach(function(l) { l.classList.remove('psn-active'); });
+    if (active) {
+      active.link.classList.add('psn-active');
+      // Scroll the sub-nav to keep active link visible
+      var linkRect = active.link.getBoundingClientRect();
+      var navRect  = subnav.getBoundingClientRect();
+      if (linkRect.right > navRect.right) {
+        subnav.querySelector('.page-subnav-inner').scrollLeft += linkRect.right - navRect.right + 20;
+      } else if (linkRect.left < navRect.left) {
+        subnav.querySelector('.page-subnav-inner').scrollLeft -= navRect.left - linkRect.left + 20;
+      }
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll(); // run on load
+
+  // Smooth-scroll with offset when clicking sub-nav links
+  links.forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      var href = this.getAttribute('href');
+      if (!href || href[0] !== '#') return;
+      var target = document.getElementById(href.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.scrollY - navH - 4;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    });
+  });
+})();
+
+// ── Services page block diagram interaction ───────────────────
+var svcCurrent = null;
+
+function svcSelect(id) {
+  var detail = document.getElementById('block-detail');
+  if (!detail) return;
+
+  // Reset all blocks
+  document.querySelectorAll('.svc-block').forEach(function(b) {
+    b.classList.remove('svc-selected', 'svc-dimmed');
+  });
+
+  // Toggle off if same block clicked again
+  if (svcCurrent === id) {
+    svcCurrent = null;
+    detail.classList.remove('bd-visible');
+    detail.innerHTML = '<div class="svc-detail-placeholder"><i class="ti ti-hand-click"></i>Select any service block above to see full details</div>';
+    return;
+  }
+
+  // Dim all, highlight selected
+  document.querySelectorAll('.svc-block').forEach(function(b) {
+    b.classList.add('svc-dimmed');
+  });
+  var sel = document.getElementById('sblk-' + id);
+  if (sel) {
+    sel.classList.remove('svc-dimmed');
+    sel.classList.add('svc-selected');
+  }
+
+  svcCurrent = id;
+  renderBlockDetail(id);  // writes HTML + adds bd-visible
+
+  // Smooth scroll to detail panel
+  setTimeout(function() {
+    detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }, 60);
+}
